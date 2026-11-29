@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-11-28T13:30:51+09:00",
+  "updatedAt": "2026-11-29T12:28:44+09:00",
   "items": [
+    {
+      "slug": "auto-ed34acbe5f",
+      "title": "Next.js Releases v16.5.0-canary.72",
+      "category": "web",
+      "date": "2026-11-29",
+      "collectedAt": "2026-11-29T12:28:44+09:00",
+      "summary": "Core Changes [upgrade] Show a * for each character of a pasted secret: #102528 [upgrade] Support a Claude subscription in next upgrade --ci: #102521 [upgrade] Support Vercel AI Gateway keys in next upgrade --ci: #102515…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.72",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-03c31a34bf",
+      "title": "Next.js Releases v16.5.0-rc.0",
+      "category": "web",
+      "date": "2026-11-29",
+      "collectedAt": "2026-11-29T12:28:44+09:00",
+      "summary": "Core Changes [16.5] Enable turbopackMinifyBeforeChunking by default: #102520 [16.5] [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102513 [16.5] [upgrade] Ask for the model and effort in next upgrade…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-83ea9fcbfa",
       "title": "Next.js Releases v16.5.0-canary.71",
@@ -91,46 +130,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/topic/special/2159045.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-242b1a12fc",
-      "title": "Next.js Releases v16.5.0-canary.69",
-      "category": "web",
-      "date": "2026-11-27",
-      "collectedAt": "2026-11-27T13:47:03+09:00",
-      "summary": "Core Changes Upgrade React from 89d7b2b4-20261123 to edae846a-20261125 : #102463 Reword the error for a blocking route loaded while navigations are paused: #102398 Say that dev validation is skipped when server caches ar…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "react",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.69",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-1820d4d38e",
-      "title": "Next.js Releases v16.5.0-canary.68",
-      "category": "web",
-      "date": "2026-11-26",
-      "collectedAt": "2026-11-27T13:47:03+09:00",
-      "summary": "Core Changes Mark @next/mcp as private: #102446 Clarify the Cache Components error for static exports: #101250 Add the next/go SDK and move Go Proxy helpers into it: #101874 Misc Changes Fix Go package declaration in nat…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.68",
-        "kind": "primary"
       },
       "auto": true
     },
