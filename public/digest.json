@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-11-29T12:28:44+09:00",
+  "updatedAt": "2026-11-30T12:56:27+09:00",
   "items": [
+    {
+      "slug": "auto-30fa0ee246",
+      "title": "Next.js Releases v16.5.0-canary.73",
+      "category": "web",
+      "date": "2026-11-30",
+      "collectedAt": "2026-11-30T12:56:27+09:00",
+      "summary": "Core Changes turbopack: document chunking defaults as minified sizes: #102540 Add statically analyzed Go route and proxy configuration: #101551 Misc Changes test: mock the canary lookup in the agent upgrade reuse test: #…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.73",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-84201dc787",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "category": "cloud",
+      "date": "2026-11-30",
+      "collectedAt": "2026-11-30T12:56:27+09:00",
+      "summary": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するためのプロトコルです。…",
+      "why": "「mcp、model context protocol」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "mcp",
+        "model context protocol"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-9fe062bf4d",
+      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+      "category": "cloud",
+      "date": "2026-11-30",
+      "collectedAt": "2026-11-30T12:56:27+09:00",
+      "summary": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルファ版に到達したことを発表しました。…",
+      "why": "「javascript」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "javascript"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-ed34acbe5f",
       "title": "Next.js Releases v16.5.0-canary.72",
@@ -74,25 +132,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-2f6195d7c1",
-      "title": "Next.js Releases v16.5.0-canary.70",
-      "category": "web",
-      "date": "2026-11-27",
-      "collectedAt": "2026-11-27T13:47:03+09:00",
-      "summary": "Misc Changes Use instant() to inspect a link on the dev server: #102453 test: rename externals-transitive fixture deps: #102464 Turbopack: return StaticImageData for images imported from node_modules: #102389 Credits Hug…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.70",
         "kind": "primary"
       },
       "auto": true
@@ -382,25 +421,6 @@
       "auto": true
     },
     {
-      "slug": "auto-8adb937887",
-      "title": "jQuery 4.1正式版がリリース、内部実装をquerySelectorAllに統一でより高速に。jQuery 3.x系最後となるjQuery 3.8も同時リリース",
-      "category": "cloud",
-      "date": "2026-11-25",
-      "collectedAt": "2026-11-25T14:13:32+09:00",
-      "summary": "jQuery開発チームは、JavaScriptライブラリ「jQuery」の最新版となる「jQuery 4.1」正式版のリリースを発表しました。 また同時にjQuery 3.x系の最後のリリースとなる「jQuery 3.8」も同時にリリースしました。…",
-      "why": "「javascript」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "javascript"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-3c6728c1bf",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "category": "ai",
@@ -493,26 +513,6 @@
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.63.0",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-95fbdaa014",
-      "title": "DHH氏が開発する「Omarchy 4.5」リリース。一般的なマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能",
-      "category": "cloud",
-      "date": "2026-11-24",
-      "collectedAt": "2026-11-24T15:44:46+09:00",
-      "summary": "Ruby on Railsの作者として知られるDHH氏が主導して開発しているデスクトップ向けのLinux OS「Omarchy」の最新版「Omarchy 4.5」（別名Omarchy Quattro RS）正式版がリリースされました。…",
-      "why": "「ruby on rails、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "ruby on rails",
-        "デスク"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html",
-        "kind": "roundup"
       },
       "auto": true
     },
