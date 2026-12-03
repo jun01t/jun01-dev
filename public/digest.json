@@ -1,6 +1,199 @@
 {
-  "updatedAt": "2026-12-03T02:59:41+09:00",
+  "updatedAt": "2026-12-04T06:58:43+09:00",
   "items": [
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.336",
+      "category": "ai",
+      "date": "2026-12-04",
+      "summary": "Added Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code",
+        "anthropic"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1c3c94f5a4",
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "category": "cloud",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now supports database branching.…",
+      "why": "「aurora、postgresql」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "aurora",
+        "postgresql"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-aee3dc674d",
+      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "category": "cloud",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表、Anthropicに関する発表） AI Factoriesは顧客のデータセンターにAI基盤を構築する AWS AI Factoriesは1年前に発表されたサービスです。…",
+      "why": "「claude、chatgpt、openai」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "claude",
+        "chatgpt",
+        "openai"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7e4bf5a7ab",
+      "title": "JAPANNEXT、ホワイトでWQHD/200Hzの27型ゲーミングモニターなど4製品",
+      "category": "gadget",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "JAPANNEXTは12月3日、WQHD(2,560×1,440ドット)対応の27型IPSパネルを搭載したゲーミングモニター「JN-IPS27G200Q-W」など4製品を発売した。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2161747.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-2255e6eb37",
+      "title": "バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ",
+      "category": "gadget",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "バッファローは12月2日、最大85WのUSB PDパススルー出力に対応したUSB Type-Cバスパワーハブ「BSH4U100C1PSV」を発売した。価格はオープンプライス。",
+      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "usb type-c"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2161718.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-139c91b497",
+      "title": "Vue Releases v3.5.47",
+      "category": "web",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-800586d671",
+      "title": "OpenAI Node SDK Releases v7.69.0",
+      "category": "ai",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "7.69.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #3227 ) ( 11ee148 ) Chores api: clarify blocking agent context compaction ( #3223 ) ( 19bb896 ) api: clarify environment file uploads a…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.69.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-43cd11f5dd",
+      "title": "Next.js Releases v16.6.0-canary.1",
+      "category": "web",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "Core Changes Return 405 for Fetch-forbidden Route Handler methods: #102709 Misc Changes docs: parallel routes named slots require default.js (v16): #102570 Turbopack: read package.json main and alias fields through typed…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 3, 2026",
+      "category": "ai",
+      "date": "2026-12-03",
+      "summary": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude",
+        "terraform"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-611a2ed3c4",
+      "title": "ほぼすべてのDAIVが集結。マウスが建設DX展で、ローカルAIミニPCなど展示",
+      "category": "gadget",
+      "date": "2026-12-03",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "マウスコンピューターは、12月2日から4日まで東京ビッグサイトで開催されている「第6回 建設DX展」に出展している。会場は南展示棟1Fでブース番号は41-21。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2161377.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-93b65bb075",
       "title": "Next.js Releases v16.5.0",
@@ -98,25 +291,6 @@
       "auto": true
     },
     {
-      "slug": "auto-89e439140c",
-      "title": "Next.js Releases v16.5.0-rc.5",
-      "category": "web",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "Core Changes [16.5] Backport Request Insights diagnostics and performance eval: #102675 [16.5] Backport diagnostics, bundled docs, image imports and DevTools fixes: #102668 [16.5] docs: prefetch=\"navigation\" follow-ups f…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.5",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-c2e62d2b36",
       "title": "Vite Releases v8.4.1",
       "category": "web",
@@ -155,20 +329,59 @@
       "auto": true
     },
     {
+      "slug": "auto-a7ba952ed8",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "category": "ai",
+      "date": "2026-12-02",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
       "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.173.0",
+      "title": "Retiring GPT-5.6 Sol and Terra in Codex",
       "category": "ai",
       "date": "2026-12-02",
       "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "New Features Custom status lines can align items left, center, or right, or spread them across the terminal width.…",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "summary": "# Retiring GPT-5.6 Sol and Terra in Codex On December 2, 2026, Codex removed [GPT-5.6 Sol and GPT-5.6 Terra](/codex/models#gpt-56-sol-and-terra-retirement) from the model picker for most users.…",
+      "why": "「codex、gpt」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "codex"
+        "codex",
+        "gpt"
       ],
       "source": {
         "name": "Codex",
         "url": "https://developers.openai.com/codex/changelog/",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-f9f78bf750",
+      "title": "Momentic builds software tests that adapt as products change",
+      "category": "ai",
+      "date": "2026-12-02",
+      "collectedAt": "2026-12-04T06:58:43+09:00",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/momentic",
         "kind": "primary"
       },
       "auto": true
@@ -193,44 +406,6 @@
       "auto": true
     },
     {
-      "slug": "auto-9bcd1801a7",
-      "title": "OpenAI Node SDK Releases v7.67.0",
-      "category": "ai",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "7.67.0 (2026-12-01) Features api: add health alert rules and notification retrieval ( #3216 ) ( 88cd404 ) Bug Fixes deps-dev: bump http-proxy-middleware from 2.0.10 to 2.0.12 in /ecosystem-tests/ts-browser-webpack ( #321…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.67.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.334",
-      "category": "ai",
-      "date": "2026-12-02",
-      "summary": "Added Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237) Windows: Added /desktop…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code",
-        "anthropic"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-87dc1533b1",
       "title": "【実録! 重役飯】部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観",
       "category": "gadget",
@@ -250,77 +425,21 @@
       "auto": true
     },
     {
-      "slug": "auto-762d5df986",
-      "title": "壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
-      "category": "gadget",
+      "slug": "auto-9bcd1801a7",
+      "title": "OpenAI Node SDK Releases v7.67.0",
+      "category": "ai",
       "date": "2026-12-02",
       "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "年末の片付けや大掃除の時期に合わせて、いらない物を処分して記事にしてほしい、という依頼が編集部から届いた。そんな物あったかな……と思いつつ物置を調べると1台大物――液晶モニターが存在したので、今回はそちらを処分するまでの経緯と方法を紹介しよう。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "summary": "7.67.0 (2026-12-01) Features api: add health alert rules and notification retrieval ( #3216 ) ( 88cd404 ) Bug Fixes deps-dev: bump http-proxy-middleware from 2.0.10 to 2.0.12 in /ecosystem-tests/ts-browser-webpack ( #321…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "モニター"
+        "openai"
       ],
       "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 1, 2026",
-      "category": "ai",
-      "date": "2026-12-01",
-      "summary": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.67.0",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-22e79941d0",
-      "title": "サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル",
-      "category": "gadget",
-      "date": "2026-12-01",
-      "collectedAt": "2026-12-01T20:28:47+09:00",
-      "summary": "サンワサプライは12月1日、コネクタ部分にマグネットを内蔵したUSB Type-Cメッシュケーブル「500-USB112」を発売した。直販価格は1,280円。",
-      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "usb type-c"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2160939.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-70453b7410",
-      "title": "キーボードもスティックも備えた8型ゲーミングPC「GPD WIN Mini Ultra」が出資受付",
-      "category": "gadget",
-      "date": "2026-12-01",
-      "collectedAt": "2026-12-01T20:28:47+09:00",
-      "summary": "クラムシェル型ポータブルゲーミングPCの最新作が、いよいよ出資を受け付け始めた。GPD Technologyは、8型液晶を搭載した「GPD WIN Mini Ultra」のクラウドファンディングをIndiegogoで開始した。12月1日時点で47人から約64万香港ドル(約1,305万円、1香港ドル=約20.4円換算)を集めており、残り期間は33日となっている。製品の出荷は2027年1月を予定している。",
-      "why": "「キーボード」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "キーボード"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2160920.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -379,25 +498,6 @@
       "source": {
         "name": "Publickey",
         "url": "https://www.publickey1.jp/blog/26/mcp39.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9fe062bf4d",
-      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
-      "category": "cloud",
-      "date": "2026-11-30",
-      "collectedAt": "2026-11-30T12:56:27+09:00",
-      "summary": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルファ版に到達したことを発表しました。…",
-      "why": "「javascript」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "javascript"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
         "kind": "roundup"
       },
       "auto": true
@@ -473,45 +573,6 @@
         "name": "Vite Releases",
         "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-c40527a629",
-      "title": "OpenAI Node SDK Releases v7.65.0",
-      "category": "ai",
-      "date": "2026-11-26",
-      "collectedAt": "2026-11-27T13:47:03+09:00",
-      "summary": "7.65.0 (2026-11-26) Features api: add spend alerts and response compaction fields ( #3196 ) ( 60103ca ) api: support updating session vaults ( #3194 ) ( b6ea5b6 ) Chores api: clarify message retries and Batch endpoints (…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.65.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-59d6898173",
-      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-      "category": "cloud",
-      "date": "2026-11-26",
-      "collectedAt": "2026-11-26T13:42:18+09:00",
-      "summary": "AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、AIエージェントはMCP経由でMCPサーバからつねに最新のスキルを取得できるようになります。また、必要なときだけスキルを読み込めるためコンテキストの節約にもなります。…",
-      "why": "「mcp、model context protocol」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "model context protocol"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -592,45 +653,6 @@
       "auto": true
     },
     {
-      "slug": "auto-f3aa9260f1",
-      "title": "Searching for distant planets with Astra",
-      "category": "ai",
-      "date": "2026-11-24",
-      "collectedAt": "2026-11-25T14:13:32+09:00",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-99b93f3e10",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "category": "ai",
-      "date": "2026-11-24",
-      "collectedAt": "2026-11-25T14:13:32+09:00",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-bd5d42adc4",
       "title": "Nuxt 4.7",
       "category": "web",
@@ -664,25 +686,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-519df97dba",
-      "title": "Vue Releases v3.5.46",
-      "category": "web",
-      "date": "2026-11-20",
-      "collectedAt": "2026-11-21T12:45:05+09:00",
-      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
-      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vue"
-      ],
-      "source": {
-        "name": "Vue Releases",
-        "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
         "kind": "primary"
       },
       "auto": true
