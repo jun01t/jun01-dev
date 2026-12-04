@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-04T06:58:43+09:00",
+  "updatedAt": "2026-12-04T20:25:57+09:00",
   "items": [
+    {
+      "slug": "auto-bdd2c0a874",
+      "title": "Vue Releases v3.6.0-rc.18",
+      "category": "web",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T20:25:57+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-91f82fb6b4",
+      "title": "ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売",
+      "category": "gadget",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T20:25:57+09:00",
+      "summary": "GPDやOne-Netbook、AYANEOを取り扱っている天空から、新たなオリジナルPCが登場した。天空は、5.5型タッチディスプレイとバッテリを内蔵したミニPC「TENKU PICO 5」と、13.2型の2in1 PC「TENKU AURA 13 Pro」を2027年1月22日に発売する。価格は前者が13万6,800円、後者が14万8,000円。…",
+      "why": "「ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "ディスプレイ"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2162038.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32cda1537c",
+      "title": "Codex CLI Release: 0.174.0",
+      "category": "ai",
+      "date": "2026-12-04",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "New Features Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env &lt;ENV_ID&gt; to choose an environment for a new chat.…",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1640db4743",
+      "title": "Next.js Releases v16.6.0-canary.2",
+      "category": "web",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T20:25:57+09:00",
+      "summary": "Core Changes dev: skip source map URLs for server-side React fake functions: #101522 docs: add file uploads and file serving to backend-for-frontend guide: #100362 Ship the bundled docs as Markdown, not the website's MDX…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "react",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-e54d787de1",
       "title": "Claude Code 2.1.336",
@@ -272,25 +349,6 @@
       "auto": true
     },
     {
-      "slug": "auto-f6007eaab8",
-      "title": "Next.js Releases v16.5.0-rc.6",
-      "category": "web",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "Core Changes [16.5] fix: hash canonical invariant ( #96737 ): #102706 Credits Huge thanks to @icyJoseph for helping!",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.6",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-c2e62d2b36",
       "title": "Vite Releases v8.4.1",
       "category": "web",
@@ -348,26 +406,6 @@
       "auto": true
     },
     {
-      "slug": "auto-32cda1537c",
-      "title": "Retiring GPT-5.6 Sol and Terra in Codex",
-      "category": "ai",
-      "date": "2026-12-02",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "# Retiring GPT-5.6 Sol and Terra in Codex On December 2, 2026, Codex removed [GPT-5.6 Sol and GPT-5.6 Terra](/codex/models#gpt-56-sol-and-terra-retirement) from the model picker for most users.…",
-      "why": "「codex、gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex",
-        "gpt"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-f9f78bf750",
       "title": "Momentic builds software tests that adapt as products change",
       "category": "ai",
@@ -402,25 +440,6 @@
         "name": "OpenAI",
         "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-87dc1533b1",
-      "title": "【実録! 重役飯】部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観",
-      "category": "gadget",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "30周年記念の重役飯、第7回のお相手は、マウスコンピューター代表取締役社長の軣 秀樹氏(以下、敬称略)。会食の場として選ばれたのは、銀座の中華料理店「天空飲茶酒家」です。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/column/executive_dinner/2159201.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -667,25 +686,6 @@
       "source": {
         "name": "Nuxt Blog",
         "url": "https://nuxt.com/blog/v4-7",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-ed6cdcdf0c",
-      "title": "Vue Releases v3.6.0-rc.16",
-      "category": "web",
-      "date": "2026-11-20",
-      "collectedAt": "2026-11-21T12:45:05+09:00",
-      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
-      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vue"
-      ],
-      "source": {
-        "name": "Vue Releases",
-        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
         "kind": "primary"
       },
       "auto": true
