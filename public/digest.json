@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-05T13:03:40+09:00",
+  "updatedAt": "2026-12-06T12:41:09+09:00",
   "items": [
+    {
+      "slug": "auto-eccc8d5d2f",
+      "title": "Next.js Releases v16.6.0-canary.5",
+      "category": "web",
+      "date": "2026-12-06",
+      "collectedAt": "2026-12-06T12:41:09+09:00",
+      "summary": "Core Changes Show the MCP endpoint in next dev startup output: #102923 MCP: report config warnings without a connected browser: #102895 Enable turbopackSeedCacheFromWorktree by default on canary: #102870 Update font data…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "mcp",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-abe0689496",
+      "title": "OpenAI Node SDK Releases v7.71.0",
+      "category": "ai",
+      "date": "2026-12-05",
+      "collectedAt": "2026-12-06T12:41:09+09:00",
+      "summary": "7.71.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #3243 ) ( 03107ed ) Bug Fixes examples: stage offline Node media before verification ( #3242 ) ( 9460357 )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-60b7afcfe6",
       "title": "OpenAI Node SDK Releases v7.70.0",
@@ -328,25 +367,6 @@
       "auto": true
     },
     {
-      "slug": "auto-43cd11f5dd",
-      "title": "Next.js Releases v16.6.0-canary.1",
-      "category": "web",
-      "date": "2026-12-03",
-      "collectedAt": "2026-12-04T06:58:43+09:00",
-      "summary": "Core Changes Return 405 for Fetch-forbidden Route Handler methods: #102709 Misc Changes docs: parallel routes named slots require default.js (v16): #102570 Turbopack: read package.json main and alias fields through typed…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-7e4bf5a7ab",
       "title": "JAPANNEXT、ホワイトでWQHD/200Hzの27型ゲーミングモニターなど4製品",
       "category": "gadget",
@@ -513,25 +533,6 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/business/customer-stories/momentic",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9bcd1801a7",
-      "title": "OpenAI Node SDK Releases v7.67.0",
-      "category": "ai",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "7.67.0 (2026-12-01) Features api: add health alert rules and notification retrieval ( #3216 ) ( 88cd404 ) Bug Fixes deps-dev: bump http-proxy-middleware from 2.0.10 to 2.0.12 in /ecosystem-tests/ts-browser-webpack ( #321…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.67.0",
         "kind": "primary"
       },
       "auto": true
