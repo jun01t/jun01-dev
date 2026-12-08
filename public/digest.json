@@ -1,39 +1,174 @@
 {
-  "updatedAt": "2026-12-07T12:59:47+09:00",
+  "updatedAt": "2026-12-08T17:00:22+09:00",
   "items": [
+    {
+      "slug": "auto-343a36f33a",
+      "title": "Vite Releases v8.4.2",
+      "category": "web",
+      "date": "2026-12-08",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "Features allow @vitejs/devtools 0.9 as peer deps ( #24289 ) ( 54307dd ) cli: plugin name on cli startup errors ( #24309 ) ( f728a5f ) Bug Fixes deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-5b6097293c",
+      "title": "Next.js Releases v16.6.0-canary.9",
+      "category": "web",
+      "date": "2026-12-08",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "Core Changes Retire experimental.cachedNavigations: #103017 Accept bundler-specific config in Request Insights dev server discovery: #103007 Avoid another next/image preload for an already-loaded candidate: #102874 Misc…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.339",
+      "category": "ai",
+      "date": "2026-12-08",
+      "summary": "Added Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-22351eab6d",
+      "title": "Next.js Releases v16.6.0-canary.8",
+      "category": "web",
+      "date": "2026-12-08",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "Misc Changes docs: Inspect React components with agent-browser: #102990 evals: Accept the per-link prefetch alias in the project eval: #102993 Revert \"Turbopack: tree-shake imports re-exported through local export lists\"…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "react",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-4d3d320da5",
+      "title": "Next.js Releases v16.6.0-canary.7",
+      "category": "web",
+      "date": "2026-12-08",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "Core Changes Enable lazy dynamic imports by default in development: #102863 Keep HMR working when a page reconnects before its old socket closes: #102853 Fix --debug-build-paths for dynamic segments on Windows: #102941 A…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6bd7555659",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "category": "cloud",
+      "date": "2026-12-08",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。…",
+      "why": "「chatgpt、openai」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt",
+        "openai"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-79a8f0418b",
+      "title": "Terraform Releases v1.17.3",
+      "category": "cloud",
+      "date": "2026-12-07",
+      "collectedAt": "2026-12-03T02:59:41+09:00",
+      "summary": "1.17.3 (December 2, 2026) NOTES: This patch release contains dependency bumps ( #39564 ) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 ( #39540 ).",
+      "why": "Terraform Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "terraform"
+      ],
+      "source": {
+        "name": "Terraform Releases",
+        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-509ff84f84",
+      "title": "Next.js Releases v16.5.1",
+      "category": "web",
+      "date": "2026-12-07",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "v16.5.1",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-be75c40092",
       "title": "Multiplayer Agents Everywhere you Work",
       "category": "ai",
       "date": "2026-12-07",
       "collectedAt": "2026-12-07T12:59:47+09:00",
-      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.…",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs, and teammates can jump in, add context, or stee…",
       "why": "Cursor Changelogの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
-      "tags": [],
+      "tags": [
+        "cursor"
+      ],
       "source": {
         "name": "Cursor Changelog",
         "url": "https://cursor.com/changelog/multiplayer-slack",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-c4db84ef9b",
-      "title": "Next.js Releases v16.6.0-canary.6",
-      "category": "web",
-      "date": "2026-12-07",
-      "collectedAt": "2026-12-07T12:59:47+09:00",
-      "summary": "Core Changes Explain missing default exports in metadata image routes: #102835 Credits Huge thanks to @aurorascharff for helping!",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "aurora",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
         "kind": "primary"
       },
       "auto": true
@@ -78,26 +213,6 @@
       "auto": true
     },
     {
-      "slug": "auto-eccc8d5d2f",
-      "title": "Next.js Releases v16.6.0-canary.5",
-      "category": "web",
-      "date": "2026-12-06",
-      "collectedAt": "2026-12-06T12:41:09+09:00",
-      "summary": "Core Changes Show the MCP endpoint in next dev startup output: #102923 MCP: report config warnings without a connected browser: #102895 Enable turbopackSeedCacheFromWorktree by default on canary: #102870 Update font data…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-abe0689496",
       "title": "OpenAI Node SDK Releases v7.71.0",
       "category": "ai",
@@ -132,43 +247,6 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.70.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-143e182975",
-      "title": "Next.js Releases v16.6.0-canary.4",
-      "category": "web",
-      "date": "2026-12-05",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "Core Changes Show a migration error for legacy Go proxy SDK imports: #102837 next-code-frame: basic Go syntax highlighting: #102859 Don't report lazy import activations as changes in dev: #102369 Run unit tests on Node.j…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.337",
-      "category": "ai",
-      "date": "2026-12-05",
-      "summary": "Added Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install in the terminal: type or paste a git@ , ht…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
         "kind": "primary"
       },
       "auto": true
@@ -212,25 +290,6 @@
       "auto": true
     },
     {
-      "slug": "auto-a38ee3241c",
-      "title": "Next.js Releases v16.6.0-canary.3",
-      "category": "web",
-      "date": "2026-12-04",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "Core Changes Fix Go module verification for the bundled Next.js SDK: #102830 Misc Changes Split slowest e2e and dev tests across shards: #102832 test: cover SSR-logged Server Component errors with fake frames: #102470 Tu…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.3",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-bdd2c0a874",
       "title": "Vue Releases v3.6.0-rc.18",
       "category": "web",
@@ -246,25 +305,6 @@
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-91f82fb6b4",
-      "title": "ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売",
-      "category": "gadget",
-      "date": "2026-12-04",
-      "collectedAt": "2026-12-04T20:25:57+09:00",
-      "summary": "GPDやOne-Netbook、AYANEOを取り扱っている天空から、新たなオリジナルPCが登場した。天空は、5.5型タッチディスプレイとバッテリを内蔵したミニPC「TENKU PICO 5」と、13.2型の2in1 PC「TENKU AURA 13 Pro」を2027年1月22日に発売する。価格は前者が13万6,800円、後者が14万8,000円。…",
-      "why": "「ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "ディスプレイ"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2162038.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -340,6 +380,25 @@
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/4/this-week-in-rails",
         "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-91f82fb6b4",
+      "title": "ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売",
+      "category": "gadget",
+      "date": "2026-12-04",
+      "collectedAt": "2026-12-04T20:25:57+09:00",
+      "summary": "GPDやOne-Netbook、AYANEOを取り扱っている天空から、新たなオリジナルPCが登場した。天空は、5.5型タッチディスプレイとバッテリを内蔵したミニPC「TENKU PICO 5」と、13.2型の2in1 PC「TENKU AURA 13 Pro」を2027年1月22日に発売する。価格は前者が13万6,800円、後者が14万8,000円。…",
+      "why": "「ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "ディスプレイ"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2162038.html",
+        "kind": "roundup"
       },
       "auto": true
     },
@@ -457,44 +516,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2161718.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-ec6a9bf546",
-      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-      "category": "cloud",
-      "date": "2026-12-03",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCEOがゲストとして登場し、AWS CEOのマット・ガーマン氏と共にAWSとOpenAIの協業について発表しました。…",
-      "why": "「openai」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-79a8f0418b",
-      "title": "Terraform Releases v1.17.3",
-      "category": "cloud",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "1.17.3 (December 2, 2026)",
-      "why": "Terraform Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "terraform"
-      ],
-      "source": {
-        "name": "Terraform Releases",
-        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -664,25 +685,6 @@
       "source": {
         "name": "Vite Releases",
         "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-6a65c26908",
-      "title": "Vite Releases v8.4.0-beta.2",
-      "category": "web",
-      "date": "2026-11-25",
-      "collectedAt": "2026-11-26T13:42:18+09:00",
-      "summary": "Features add plugin name to hook errors ( #24107 ) ( 40475e5 ) add plugin name to module hook errors ( #24151 ) ( e1e1ac8 ) Bug Fixes close server on failed start (fix #23965 ) ( #24020 ) ( c732677 ) css: dedupe CSS of i…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
         "kind": "primary"
       },
       "auto": true
