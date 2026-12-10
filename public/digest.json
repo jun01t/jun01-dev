@@ -1,60 +1,190 @@
 {
-  "updatedAt": "2026-12-09T16:27:56+09:00",
+  "updatedAt": "2026-12-10T20:04:03+09:00",
   "items": [
     {
-      "slug": "auto-125628c9aa",
-      "title": "USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから",
-      "category": "gadget",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "バッファローは12月9日、USB Type-C給電で動作する3ポートスイッチングハブ「LSW-GT-3US」シリーズを発売した。価格はオープンプライスで、Amazon向けモデルの「LSW-GT-3US/NBK」の場合、2,180円。",
-      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
+      "slug": "auto-343a36f33a",
+      "title": "Vite Releases v8.4.2",
+      "category": "web",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-08T17:00:22+09:00",
+      "summary": "Features allow @vitejs/devtools 0.9 as peer deps ( #24289 ) ( 54307dd ) cli: plugin name on cli startup errors ( #24309 ) ( f728a5f ) Bug Fixes deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "usb type-c"
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-ebe9286130",
+      "title": "plugin-legacy@8.2.5",
+      "category": "web",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "Bug Fixes deps: update all non-major dependencies ( #24027 ) ( a13aa04 ) deps: update all non-major dependencies ( #24103 ) ( c11a671 ) deps: update all non-major dependencies ( #24190 ) ( 87d8a5a ) deps: update all non-…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1a3369bd70",
+      "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
+      "category": "gadget",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "MSIは12月10日、120Hz駆動のフルHD IPSパネルを採用し、目の疲労度合いをチェックできる機能も備えた24.5型モニター「PRO MP251P12」を発売した。直販価格は1万9,800円。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163148.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163635.html",
         "kind": "roundup"
       },
       "auto": true
     },
     {
-      "slug": "auto-8fd522c0b3",
-      "title": "HDMIとミニD-Sub15ピン搭載のUSB Type-Cドック、サンワサプライから",
+      "slug": "auto-9ee02e0c22",
+      "title": "天板中央にロゴ、CM登場の「mouse X2」特別デザインモデル",
       "category": "gadget",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "サンワサプライは、HDMI、ミニD-Sub15ピン搭載のUSB Type-Cドッキングステーション「USB-5TCH30BK」を発売した。直販価格は9,580円。",
-      "why": "「usb type-c、ドッキング」に触れているので拾いました。全文の判断は出典を見てください。",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "CMに登場している特別デザインのモデルが、製品化された。マウスコンピューターは12月10日、約981gのRyzen搭載モバイルノート「mouse X2」シリーズに、同社のロゴを中央に大きくあしらった特別モデル「mouse X2-A5A01FG-A」を追加し、発売した。価格は20万3,800円から。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "usb type-c",
-        "ドッキング"
+        "マウス"
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163106.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163448.html",
         "kind": "roundup"
       },
       "auto": true
     },
     {
-      "slug": "auto-598a8cf3d9",
-      "title": "サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー",
-      "category": "gadget",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "サンワサプライは12月8日、最大21,000Paの吸引力を備えるコードレスハンディクリーナー「200-CDVC003」を発売した。直販価格は9,980円。",
-      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.341",
+      "category": "ai",
+      "date": "2026-12-10",
+      "summary": "Added Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Self-hosted runner: Added --health-host 127.0.0.1 , a /readyz page on the orc…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "usb type-c"
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-712f1453e5",
+      "title": "Next.js Releases v16.6.0-canary.11",
+      "category": "web",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "Core Changes docs: add for guidance written for coding agents: #103132 Turbopack cache seeding: compare worktree paths by filesystem identity: #103032 Make every new segment a scroll target on navigation: #102084 Allow l…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-47aa180e27",
+      "title": "OpenAI Node SDK Releases v7.72.0",
+      "category": "ai",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "7.72.0 (2026-12-09) Features api: add moderation options to image edits ( #3249 ) ( 0834439 ) api: add subagent token usage ( #3239 ) ( e84f0bd ) api: expose image model IDs in responses ( #3260 ) ( 9f39ec3 ) api: suppor…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.72.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-550e879ddd",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "category": "ai",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e76431827b",
+      "title": "How much water and electricity does AI use?",
+      "category": "ai",
+      "date": "2026-12-09",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt",
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-d98a3d780d",
+      "title": "自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場",
+      "category": "gadget",
+      "date": "2026-12-09",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "Nous Researchは12月9日、自己改善型AIエージェント「Hermes Agent v1.0.0」を発表した。クラウド/Webアプリの「Hermes Web」、デスクトップアプリの「Hermes Desktop」、コマンドライン版の「Hermes CLI」を展開する。…",
+      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク"
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163086.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163331.html",
         "kind": "roundup"
       },
       "auto": true
@@ -79,6 +209,43 @@
       "auto": true
     },
     {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 9, 2026",
+      "category": "ai",
+      "date": "2026-12-09",
+      "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-125628c9aa",
+      "title": "USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから",
+      "category": "gadget",
+      "date": "2026-12-09",
+      "collectedAt": "2026-12-09T16:27:56+09:00",
+      "summary": "バッファローは12月9日、USB Type-C給電で動作する3ポートスイッチングハブ「LSW-GT-3US」シリーズを発売した。価格はオープンプライスで、Amazon向けモデルの「LSW-GT-3US/NBK」の場合、2,180円。",
+      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "usb type-c"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163148.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
       "slug": "auto-5881de1d75",
       "title": "Next.js Releases v16.6.0-canary.10",
       "category": "web",
@@ -93,25 +260,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.340",
-      "category": "ai",
-      "date": "2026-12-09",
-      "summary": "Added Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code",
-        "anthropic"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
         "kind": "primary"
       },
       "auto": true
@@ -175,63 +323,6 @@
       "auto": true
     },
     {
-      "slug": "auto-343a36f33a",
-      "title": "Vite Releases v8.4.2",
-      "category": "web",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "Features allow @vitejs/devtools 0.9 as peer deps ( #24289 ) ( 54307dd ) cli: plugin name on cli startup errors ( #24309 ) ( f728a5f ) Bug Fixes deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9d8294588b",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "category": "ai",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/millennium-expands-openai-access",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 8, 2026",
-      "category": "ai",
-      "date": "2026-12-08",
-      "summary": "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-08563a4f95",
       "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
       "category": "web",
@@ -285,25 +376,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-4d3d320da5",
-      "title": "Next.js Releases v16.6.0-canary.7",
-      "category": "web",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "Core Changes Enable lazy dynamic imports by default in development: #102863 Keep HMR working when a page reconnects before its old socket closes: #102853 Fix --debug-build-paths for dynamic segments on Windows: #102941 A…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
         "kind": "primary"
       },
       "auto": true
@@ -363,25 +435,6 @@
         "name": "Cursor Changelog",
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d1a08c581b",
-      "title": "【ギア推し】撃とうと思ったときにはもう撃っていた。「PRO X3 SUPERSTRIKE」が変えるゲーム体験",
-      "category": "gadget",
-      "date": "2026-12-07",
-      "collectedAt": "2026-12-07T12:59:47+09:00",
-      "summary": "マウスのボタンはカチッと押し込んで初めて反応するものだと思っていた。 だが、「PRO X3 SUPERSTRIKE」を使うとその前提が崩れる。左ボタンのアクチュエーションを一番浅い設定にすると、押し込んだつもりになる前にもう弾が出ている。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2162121.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -459,25 +512,6 @@
       "source": {
         "name": "TypeScript Blog",
         "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9d20888656",
-      "title": "Expanding AI access for California’s public servants",
-      "category": "ai",
-      "date": "2026-12-05",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
         "kind": "primary"
       },
       "auto": true
@@ -598,25 +632,6 @@
       "auto": true
     },
     {
-      "slug": "auto-e0e94d9c4e",
-      "title": "OpenAI Node SDK Releases v7.68.0",
-      "category": "ai",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "7.68.0 (2026-12-02) Features api: allow disabling noise reduction in Realtime sessions ( #3222 ) ( b2fa002 ) Bug Fixes responses: accept URL citations in streamed function arguments ( #3220 ) ( e4cee61 )",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.68.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-d3609f7d07",
       "title": "Nuxt Releases v4.7.1",
       "category": "web",
@@ -668,25 +683,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-ca80b0467b",
-      "title": "Vite Releases v8.4.0",
-      "category": "web",
-      "date": "2026-11-26",
-      "collectedAt": "2026-11-27T13:47:03+09:00",
-      "summary": "Features add plugin name to hook errors ( #24107 ) ( 40475e5 ) add plugin name to module hook errors ( #24151 ) ( e1e1ac8 ) add environment.addSafeModule ( #23974 ) ( e0fe98a ) add server.fs.strict: 'extended' ( #23972 )…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
         "kind": "primary"
       },
       "auto": true
