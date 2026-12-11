@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-10T20:04:03+09:00",
+  "updatedAt": "2026-12-11T20:55:08+09:00",
   "items": [
+    {
+      "slug": "auto-6f3993205a",
+      "title": "Next.js Releases v16.6.0-canary.14",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "v16.6.0-canary.14",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.14",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-5f4ed3e915",
+      "title": "Vue Releases v3.6.0-rc.19",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1c9f1e306d",
+      "title": "Next.js Releases v16.6.0-canary.13",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "v16.6.0-canary.13",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.13",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-84c22104a7",
+      "title": "Next.js Releases v16.6.0-canary.12",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "Core Changes Use auto as default Turbopack plugin runtime strategy: #103150 Clarify ESLint guidance for Route Handlers that redirect off-site: #103171 Give Instant Insights entries their own request ID: #102274 Rename in…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32cda1537c",
+      "title": "Codex CLI Release: 0.177.1",
+      "category": "ai",
+      "date": "2026-12-11",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.345",
+      "category": "ai",
+      "date": "2026-12-11",
+      "summary": "Added Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging.…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-509ff84f84",
+      "title": "Next.js Releases v16.5.1",
+      "category": "web",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary.…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-343a36f33a",
       "title": "Vite Releases v8.4.2",
@@ -57,6 +189,43 @@
       "auto": true
     },
     {
+      "slug": "auto-f21ee4ef23",
+      "title": "Reconstructing molecular structures with AI",
+      "category": "ai",
+      "date": "2026-12-10",
+      "collectedAt": "2026-12-11T20:55:08+09:00",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 10, 2026",
+      "category": "ai",
+      "date": "2026-12-10",
+      "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
       "slug": "auto-9ee02e0c22",
       "title": "天板中央にロゴ、CM登場の「mouse X2」特別デザインモデル",
       "category": "gadget",
@@ -72,43 +241,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2163448.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.341",
-      "category": "ai",
-      "date": "2026-12-10",
-      "summary": "Added Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Self-hosted runner: Added --health-host 127.0.0.1 , a /readyz page on the orc…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-712f1453e5",
-      "title": "Next.js Releases v16.6.0-canary.11",
-      "category": "web",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "Core Changes docs: add for guidance written for coding agents: #103132 Turbopack cache seeding: compare worktree paths by filesystem identity: #103032 Make every new segment a scroll target on navigation: #102084 Allow l…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -190,43 +322,6 @@
       "auto": true
     },
     {
-      "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.175.0",
-      "category": "ai",
-      "date": "2026-12-09",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON.…",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 9, 2026",
-      "category": "ai",
-      "date": "2026-12-09",
-      "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-125628c9aa",
       "title": "USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから",
       "category": "gadget",
@@ -242,25 +337,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2163148.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5881de1d75",
-      "title": "Next.js Releases v16.6.0-canary.10",
-      "category": "web",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "Core Changes replace immediate queue with intrusive linked list: #103064 Omit sourcesContent from next-server runtime bundle source maps: #103079 Remove test-only HMR socket-close logs from dev hot reloaders: #103009 Don…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -303,26 +379,6 @@
       "auto": true
     },
     {
-      "slug": "auto-cc87b25e86",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "category": "ai",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "why": "「gpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-08563a4f95",
       "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
       "category": "web",
@@ -337,45 +393,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5b6097293c",
-      "title": "Next.js Releases v16.6.0-canary.9",
-      "category": "web",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "Core Changes Retire experimental.cachedNavigations: #103017 Accept bundler-specific config in Request Insights dev server discovery: #103007 Avoid another next/image preload for an already-loaded candidate: #102874 Misc…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-22351eab6d",
-      "title": "Next.js Releases v16.6.0-canary.8",
-      "category": "web",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "Misc Changes docs: Inspect React components with agent-browser: #102990 evals: Accept the per-link prefetch alias in the project eval: #102993 Revert \"Turbopack: tree-shake imports re-exported through local export lists\"…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "react",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
         "kind": "primary"
       },
       "auto": true
@@ -666,23 +683,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-ca890a7551",
-      "title": "credentials:keys, bulk Action Text, and more!",
-      "category": "web",
-      "date": "2026-11-27",
-      "collectedAt": "2026-11-28T13:30:51+09:00",
-      "summary": "You can now list credential keys without printing their values, Action Text stops querying once per attachment, and Action Mailer boots without Active Job.…",
-      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [],
-      "source": {
-        "name": "Ruby on Rails",
-        "url": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
         "kind": "primary"
       },
       "auto": true
