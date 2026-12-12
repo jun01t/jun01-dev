@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-11T20:55:08+09:00",
+  "updatedAt": "2026-12-12T21:08:53+09:00",
   "items": [
+    {
+      "slug": "auto-84d11a23d5",
+      "title": "OpenAI Node SDK Releases v7.74.0",
+      "category": "ai",
+      "date": "2026-12-12",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "7.74.0 (2026-12-12) Features api: flag mixed query parameters and request options ( #3270 ) ( befe4b3 ) api: support agent session expiration ( #3271 ) ( e341595 ) expose retry waits and call summaries in the TypeScript…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai",
+        "typescript"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.74.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.346",
+      "category": "ai",
+      "date": "2026-12-12",
+      "summary": "Added Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved opt…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-588e8d8392",
+      "title": "Next.js Releases v16.6.0-canary.16",
+      "category": "web",
+      "date": "2026-12-12",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "Core Changes fix: default permanentRedirect to push in Server Actions: #103209 Refresh Pages Router data when a change arrives during navigation: #103077 Handle Pages Router HMR changes announced before hydration: #10307…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-243dc8da1e",
+      "title": "OpenAI Node SDK Releases v7.73.0",
+      "category": "ai",
+      "date": "2026-12-12",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "7.73.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( cd99538 ) api: add hosted and client-side video reads ( cd99538 ) api: add organization and project text watermarking settings ( #32…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai",
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.73.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-a0beaac744",
+      "title": "Introducing GPT‑6.3 Astra",
+      "category": "ai",
+      "date": "2026-12-12",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-22bb069c74",
+      "title": "Next.js Releases v16.6.0-canary.15",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "Misc Changes Skip already published or staged packages when retrying the release publish: #103213 Credits Huge thanks to @sokra for helping!",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-6f3993205a",
       "title": "Next.js Releases v16.6.0-canary.14",
@@ -59,35 +174,17 @@
       "auto": true
     },
     {
-      "slug": "auto-84c22104a7",
-      "title": "Next.js Releases v16.6.0-canary.12",
-      "category": "web",
-      "date": "2026-12-11",
-      "collectedAt": "2026-12-11T20:55:08+09:00",
-      "summary": "Core Changes Use auto as default Turbopack plugin runtime strategy: #103150 Clarify ESLint guidance for Route Handlers that redirect off-site: #103171 Give Instant Insights entries their own request ID: #102274 Rename in…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.177.1",
+      "title": "Codex CLI Release: 0.177.3",
       "category": "ai",
       "date": "2026-12-11",
       "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "summary": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.…",
+      "why": "「codex、gpt」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "codex"
+        "codex",
+        "gpt"
       ],
       "source": {
         "name": "Codex",
@@ -97,38 +194,58 @@
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.345",
+      "slug": "auto-e9e709dd79",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "category": "ai",
       "date": "2026-12-11",
-      "summary": "Added Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging.…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "claude code"
+        "gpt"
       ],
       "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
         "kind": "primary"
       },
       "auto": true
     },
     {
-      "slug": "auto-509ff84f84",
-      "title": "Next.js Releases v16.5.1",
-      "category": "web",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-11T20:55:08+09:00",
-      "summary": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary.…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 11, 2026",
+      "category": "ai",
+      "date": "2026-12-11",
+      "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "next.js"
+        "claude"
       ],
       "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-38ae6e6433",
+      "title": "PostgreSQL distinct_on, assert_true/false and more",
+      "category": "web",
+      "date": "2026-12-11",
+      "collectedAt": "2026-12-12T21:08:53+09:00",
+      "summary": "Hi, Wojtek here. Let’s go through another huge list of merged code to the Rails codebase. Gemini 4 Neon benchmark Takes over the first place in Agents on Rails with 69.6% accuracy.…",
+      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "postgresql",
+        "rails"
+      ],
+      "source": {
+        "name": "Ruby on Rails",
+        "url": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
         "kind": "primary"
       },
       "auto": true
@@ -170,25 +287,6 @@
       "auto": true
     },
     {
-      "slug": "auto-1a3369bd70",
-      "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
-      "category": "gadget",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "MSIは12月10日、120Hz駆動のフルHD IPSパネルを採用し、目の疲労度合いをチェックできる機能も備えた24.5型モニター「PRO MP251P12」を発売した。直販価格は1万9,800円。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163635.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-f21ee4ef23",
       "title": "Reconstructing molecular structures with AI",
       "category": "ai",
@@ -208,20 +306,21 @@
       "auto": true
     },
     {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 10, 2026",
-      "category": "ai",
+      "slug": "auto-1a3369bd70",
+      "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
+      "category": "gadget",
       "date": "2026-12-10",
-      "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-10T20:04:03+09:00",
+      "summary": "MSIは12月10日、120Hz駆動のフルHD IPSパネルを採用し、目の疲労度合いをチェックできる機能も備えた24.5型モニター「PRO MP251P12」を発売した。直販価格は1万9,800円。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "claude"
+        "モニター"
       ],
       "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163635.html",
+        "kind": "roundup"
       },
       "auto": true
     },
@@ -283,26 +382,6 @@
       "auto": true
     },
     {
-      "slug": "auto-e76431827b",
-      "title": "How much water and electricity does AI use?",
-      "category": "ai",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-d98a3d780d",
       "title": "自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場",
       "category": "gadget",
@@ -337,25 +416,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2163148.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-32a73805d6",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "category": "ai",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/vulnerability-response-with-ai",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -495,26 +555,6 @@
       "auto": true
     },
     {
-      "slug": "auto-60b7afcfe6",
-      "title": "OpenAI Node SDK Releases v7.70.0",
-      "category": "ai",
-      "date": "2026-12-05",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "7.70.0 (2026-12-05) ⚠ BREAKING CHANGES api: On external storage list, retrieve, and validate results, TypeScript callers must check provider.type !== 'custom_endpoint' before reading provider.region , even if they only u…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai",
-        "typescript"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.70.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-58129e9101",
       "title": "Announcing TypeScript 7.1 RC",
       "category": "web",
@@ -611,25 +651,6 @@
       "auto": true
     },
     {
-      "slug": "auto-800586d671",
-      "title": "OpenAI Node SDK Releases v7.69.0",
-      "category": "ai",
-      "date": "2026-12-03",
-      "collectedAt": "2026-12-04T06:58:43+09:00",
-      "summary": "7.69.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #3227 ) ( 11ee148 ) Chores api: clarify blocking agent context compaction ( #3223 ) ( 19bb896 ) api: clarify environment file uploads a…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.69.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-c2e62d2b36",
       "title": "Vite Releases v8.4.1",
       "category": "web",
@@ -664,25 +685,6 @@
       "source": {
         "name": "Nuxt Releases",
         "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-30feff4664",
-      "title": "Vue Releases v3.6.0-rc.17",
-      "category": "web",
-      "date": "2026-11-27",
-      "collectedAt": "2026-11-28T13:30:51+09:00",
-      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
-      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vue"
-      ],
-      "source": {
-        "name": "Vue Releases",
-        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
         "kind": "primary"
       },
       "auto": true
