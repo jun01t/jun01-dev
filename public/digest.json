@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-13T18:53:52+09:00",
+  "updatedAt": "2026-12-14T19:28:23+09:00",
   "items": [
+    {
+      "slug": "auto-b07bf392fc",
+      "title": "Vite Releases v8.4.3",
+      "category": "web",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "Features build: support chunkImportMap.include of Rolldown ( #24124 ) ( 24d9285 ) glob: point parse errors at the offending argument ( #24362 ) ( 6f76348 ) Bug Fixes add PluginContext.markNotCacheable with a dummy implem…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7f0c3f22ae",
+      "title": "create-vite@9.4.1",
+      "category": "web",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "Bug Fixes create-vite: type the Svelte JS mount target ( #24351 ) ( 2b68154 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update all…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-14408196ff",
+      "title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
+      "category": "gadget",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "マウスコンピューターは12月14日、Core Ultra 9 285HとGeForce RTX 5070 Laptop GPUを搭載した16型クリエイター向けノート「DAIV Z6-I9G70SR-B」を発売した。価格は47万9,800円から。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2164520.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-054513a1ab",
+      "title": "RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル [Sponsored]",
+      "category": "gadget",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "パソコン工房を運営するユニットコムは、ゲーミングPCブランドの「LEVEL∞(レベルインフィニティ)」から、ミドルタワー型デスクトップPCの「LEVEL-R789-225F-SKX」および「LEVEL-R789-225F-UKX」を発売した。",
+      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/topic/special/2163897.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6d8f6e3957",
+      "title": "Next.js Releases v16.6.0-canary.18",
+      "category": "web",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "Core Changes [static-gen] Simplify export worker setup: #103282 Trace Jest test files and prewarm the Haste index in Storm: #103273 Misc Changes turbo-tasks-backend: encode CellData ids as runs of (type, length): #103271…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e500068b22",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "category": "cloud",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-14T19:28:23+09:00",
+      "summary": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサービスとして提供している「HCP Terraform」（旧Terraform Cloud/Terraform SaaS）に対する不正アクセスがあったことを明らかにしました。…",
+      "why": "「terraform」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "terraform"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-a7ac667ac9",
       "title": "Next.js Releases v16.6.0-canary.17",
@@ -151,25 +265,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-6f3993205a",
-      "title": "Next.js Releases v16.6.0-canary.14",
-      "category": "web",
-      "date": "2026-12-11",
-      "collectedAt": "2026-12-11T20:55:08+09:00",
-      "summary": "v16.6.0-canary.14",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.14",
         "kind": "primary"
       },
       "auto": true
@@ -382,44 +477,6 @@
       "auto": true
     },
     {
-      "slug": "auto-d98a3d780d",
-      "title": "自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場",
-      "category": "gadget",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "Nous Researchは12月9日、自己改善型AIエージェント「Hermes Agent v1.0.0」を発表した。クラウド/Webアプリの「Hermes Web」、デスクトップアプリの「Hermes Desktop」、コマンドライン版の「Hermes CLI」を展開する。…",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163331.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-125628c9aa",
-      "title": "USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから",
-      "category": "gadget",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "バッファローは12月9日、USB Type-C給電で動作する3ポートスイッチングハブ「LSW-GT-3US」シリーズを発売した。価格はオープンプライスで、Amazon向けモデルの「LSW-GT-3US/NBK」の場合、2,180円。",
-      "why": "「usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "usb type-c"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163148.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-23cdb2c4f2",
       "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
       "category": "cloud",
@@ -612,26 +669,6 @@
       "auto": true
     },
     {
-      "slug": "auto-1c3c94f5a4",
-      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
-      "category": "cloud",
-      "date": "2026-12-04",
-      "collectedAt": "2026-12-04T06:58:43+09:00",
-      "summary": "Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now supports database branching.…",
-      "why": "「aurora、postgresql」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "aurora",
-        "postgresql"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-139c91b497",
       "title": "Vue Releases v3.5.47",
       "category": "web",
@@ -646,45 +683,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-c2e62d2b36",
-      "title": "Vite Releases v8.4.1",
-      "category": "web",
-      "date": "2026-12-02",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "Features css: declare style module sizes to Rolldown ( #24230 ) ( b7462b4 ) types: expose ResolvedEnvironmentOptions ( #24285 ) ( e0954f2 ) Bug Fixes deps: update @polka/compression to 1.0.0-next.28 ( #24267 ) ( 14c7399…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d3609f7d07",
-      "title": "Nuxt Releases v4.7.1",
-      "category": "web",
-      "date": "2026-12-01",
-      "collectedAt": "2026-12-01T20:28:47+09:00",
-      "summary": "v4.7.1 is the next patch release. 👉 Changelog compare changes 🔥 Performance nuxt: look up island client teleports once ( #37300 ) nuxt: reuse precomputed static app head across requests ( #37274 ) vite-server,vite,kit:…",
-      "why": "Nuxt Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "nuxt",
-        "vite"
-      ],
-      "source": {
-        "name": "Nuxt Releases",
-        "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.1",
         "kind": "primary"
       },
       "auto": true
