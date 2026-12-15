@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-14T19:28:23+09:00",
+  "updatedAt": "2026-12-16T01:23:47+09:00",
   "items": [
+    {
+      "slug": "auto-ed03273c04",
+      "title": "Next.js Releases v16.6.0-canary.20",
+      "category": "web",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "Core Changes Enable Node.js compile cache for next dev: #101802 Share next-server runtime bundles across bundlers: #103093 Misc Changes Turbopack: represent the root directory as /ROOT : #103229 Declare unified dependenc…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js",
+        "node.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-2e39a81e11",
+      "title": "Vite Releases v8.4.4",
+      "category": "web",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "Features point worker options and /public import errors at the source position ( #24451 ) ( 6a8f984 ) Bug Fixes asset: watch imported assets in bundled mode ( #23944 ) ( 82f8375 ) bundled-dev: fallback page races ( #2436…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-dce91ad732",
+      "title": "ChatGPTがMacをリアルタイム操作する「Skydive」、従来比10倍超の速さ",
+      "category": "gadget",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "しゃべるだけで、ChatGPTがMacをその場で操作してくれる。OpenAIは12月14日(現地時間)、ChatGPTのmacOS向けデスクトップアプリに、画面を見ながらリアルタイムにPCを操作する新しいインターフェイス「Skydive」を追加した。ChatGPT Pro(一部地域除く)とChatGPT Business Premiumユーザー(全世界)に向けて順次提供を始めている。Windows版は近日中にリリースする。",
+      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2164839.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.347",
+      "category": "ai",
+      "date": "2026-12-15",
+      "summary": "Added Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-c8d856413a",
+      "title": "Next.js Releases v16.6.0-canary.19",
+      "category": "web",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "Core Changes Use TypeScript 7 for workspace builds and type checks: #103313 Remove the Prettier fallback and format the repository with oxfmt: #103310 Turbopack: hand worker threads to the request that created them: #103…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js",
+        "typescript"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0aa1376f92",
+      "title": "OpenAI Node SDK Releases v7.74.1",
+      "category": "ai",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "7.74.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #3281 ) ( a9566cd ) Chores api: use native constants for additional fixed schema values ( #3279 ) ( 0c58fbe )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-250fe17bbc",
+      "title": "Meet Skydive",
+      "category": "ai",
+      "date": "2026-12-15",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-b07bf392fc",
       "title": "Vite Releases v8.4.3",
@@ -35,6 +169,101 @@
       "source": {
         "name": "Vite Releases",
         "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32cda1537c",
+      "title": "Chat and Work are now in one place",
+      "category": "ai",
+      "date": "2026-12-14",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "# Chat and Work are now in one place You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation.…",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-b14c2b6f42",
+      "title": "How teams across MIXI build software with Codex",
+      "category": "ai",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-9c6dcac455",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "category": "ai",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e7d1442e16",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "category": "ai",
+      "date": "2026-12-14",
+      "collectedAt": "2026-12-16T01:23:47+09:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 14, 2026",
+      "category": "ai",
+      "date": "2026-12-14",
+      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude",
+        "anthropic"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "kind": "primary"
       },
       "auto": true
@@ -156,62 +385,6 @@
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.346",
-      "category": "ai",
-      "date": "2026-12-12",
-      "summary": "Added Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved opt…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-588e8d8392",
-      "title": "Next.js Releases v16.6.0-canary.16",
-      "category": "web",
-      "date": "2026-12-12",
-      "collectedAt": "2026-12-12T21:08:53+09:00",
-      "summary": "Core Changes fix: default permanentRedirect to push in Server Actions: #103209 Refresh Pages Router data when a change arrives during navigation: #103077 Handle Pages Router HMR changes announced before hydration: #10307…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.177.4",
-      "category": "ai",
-      "date": "2026-12-12",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-243dc8da1e",
       "title": "OpenAI Node SDK Releases v7.73.0",
       "category": "ai",
@@ -232,44 +405,6 @@
       "auto": true
     },
     {
-      "slug": "auto-a0beaac744",
-      "title": "Introducing GPT‑6.3 Astra",
-      "category": "ai",
-      "date": "2026-12-12",
-      "collectedAt": "2026-12-12T21:08:53+09:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-22bb069c74",
-      "title": "Next.js Releases v16.6.0-canary.15",
-      "category": "web",
-      "date": "2026-12-11",
-      "collectedAt": "2026-12-12T21:08:53+09:00",
-      "summary": "Misc Changes Skip already published or staged packages when retrying the release publish: #103213 Credits Huge thanks to @sokra for helping!",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-5f4ed3e915",
       "title": "Vue Releases v3.6.0-rc.19",
       "category": "web",
@@ -284,43 +419,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e9e709dd79",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "category": "ai",
-      "date": "2026-12-11",
-      "collectedAt": "2026-12-12T21:08:53+09:00",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 11, 2026",
-      "category": "ai",
-      "date": "2026-12-11",
-      "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "kind": "primary"
       },
       "auto": true
@@ -365,42 +463,6 @@
       "auto": true
     },
     {
-      "slug": "auto-ebe9286130",
-      "title": "plugin-legacy@8.2.5",
-      "category": "web",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "Bug Fixes deps: update all non-major dependencies ( #24027 ) ( a13aa04 ) deps: update all non-major dependencies ( #24103 ) ( c11a671 ) deps: update all non-major dependencies ( #24190 ) ( 87d8a5a ) deps: update all non-…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-f21ee4ef23",
-      "title": "Reconstructing molecular structures with AI",
-      "category": "ai",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-11T20:55:08+09:00",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-1a3369bd70",
       "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
       "category": "gadget",
@@ -420,25 +482,6 @@
       "auto": true
     },
     {
-      "slug": "auto-9ee02e0c22",
-      "title": "天板中央にロゴ、CM登場の「mouse X2」特別デザインモデル",
-      "category": "gadget",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "CMに登場している特別デザインのモデルが、製品化された。マウスコンピューターは12月10日、約981gのRyzen搭載モバイルノート「mouse X2」シリーズに、同社のロゴを中央に大きくあしらった特別モデル「mouse X2-A5A01FG-A」を追加し、発売した。価格は20万3,800円から。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2163448.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-47aa180e27",
       "title": "OpenAI Node SDK Releases v7.72.0",
       "category": "ai",
@@ -453,25 +496,6 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.72.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-550e879ddd",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "category": "ai",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-10T20:04:03+09:00",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
         "kind": "primary"
       },
       "auto": true
@@ -589,25 +613,6 @@
         "name": "Publickey",
         "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-abe0689496",
-      "title": "OpenAI Node SDK Releases v7.71.0",
-      "category": "ai",
-      "date": "2026-12-05",
-      "collectedAt": "2026-12-06T12:41:09+09:00",
-      "summary": "7.71.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #3243 ) ( 03107ed ) Bug Fixes examples: stage offline Node media before verification ( #3242 ) ( 9460357 )",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
-        "kind": "primary"
       },
       "auto": true
     },
