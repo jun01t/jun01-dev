@@ -1,6 +1,180 @@
 {
-  "updatedAt": "2026-12-16T19:04:33+09:00",
+  "updatedAt": "2026-12-17T12:00:04+09:00",
   "items": [
+    {
+      "slug": "auto-a9206cbe3a",
+      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+      "category": "gadget",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
+      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "キーボード",
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-d87e000df5",
+      "title": "Next.js Releases v16.6.0-canary.24",
+      "category": "web",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "Misc Changes Turbopack: don't select an evaluation fragment of an unsplit module: #103459 turbopack: share sourcesContent between minified and unminified source maps: #103448 Turbopack: support webpack loader emitFile wi…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.351",
+      "category": "ai",
+      "date": "2026-12-17",
+      "summary": "Bug fixes and reliability improvements",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-20e93d0e0e",
+      "title": "OpenAI Node SDK Releases v7.77.0",
+      "category": "ai",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "7.77.0 (2026-12-16) Features api: expose agent session outcome status ( #3294 ) ( 56edfea ) api: support agent session outcome commands and events ( #3309 ) ( e6df88f ) Bug Fixes api: skip formatting disabled response lo…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-3684b3632d",
+      "title": "Next.js Releases v16.5.3",
+      "category": "web",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "v16.5.3",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-5f98436fc7",
+      "title": "初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored]",
+      "category": "gadget",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "ゲーミングPCの値上がりが続いている。デスクトップで一式揃えるとなると本体のほかにモニターやキーボードも必要になり、予算がふくらみがちだ。初めての1台をどう選ぶか迷っている人も多いのではないだろうか。",
+      "why": "「モニター、キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター",
+        "キーボード",
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/topic/special/2163978.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-950adc678b",
+      "title": "Next.js Releases v16.6.0-canary.23",
+      "category": "web",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "Core Changes Make @next/mcp public again and re-enable its deploy tests: #102467 Don't publish a Turbopack dev route removed while compiling: #103325 Ignore HMR changes and cleanup from replaced Turbopack change subscrip…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "mcp",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e839cec374",
+      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+      "category": "cloud",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 HashiCorpは12月7日、社内で利用していた継続的インテグレーション（CI）システムに悪意のある活動を発見。…",
+      "why": "「terraform」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "terraform"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-eb8e6e6665",
+      "title": "Next.js Releases v16.6.0-canary.22",
+      "category": "web",
+      "date": "2026-12-16",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "Misc Changes Docs: Address comments on turbopack migration docs: #103421 Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321 Docs: Add a migration guide for moving webpack config to turbopack:…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-174f6e492a",
       "title": "OpenAI Node SDK Releases v7.76.0",
@@ -79,19 +253,20 @@
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.348",
+      "slug": "auto-bab42aca15",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "category": "ai",
       "date": "2026-12-16",
-      "summary": "Added Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "claude code"
+        "codex"
       ],
       "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
         "kind": "primary"
       },
       "auto": true
@@ -101,36 +276,15 @@
       "title": "Claude Platform release notes — December 16, 2026",
       "category": "ai",
       "date": "2026-12-16",
-      "summary": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+      "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .",
       "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "claude",
-        "anthropic"
+        "claude"
       ],
       "source": {
         "name": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-64bd44bf0e",
-      "title": "Next.js Releases v16.6.0-canary.21",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "Core Changes Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403 Cache Next.js release code, bundled docs, and DevTools independently: #103404 Use Rspack native extractSourceMap i…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
         "kind": "primary"
       },
       "auto": true
@@ -155,63 +309,6 @@
       "auto": true
     },
     {
-      "slug": "auto-64e37ed083",
-      "title": "Next.js Releases v16.5.2",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Act…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-884939800f",
-      "title": "Next.js Releases v15.5.31",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Act…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-2686a4466d",
-      "title": "HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」",
-      "category": "gadget",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "HeyGenは、HTMLベースで動画を編集できるオープンソースのAI動画編集フレームワーク「HyperFrames」を公開している。Apache 2.0ライセンスで公開されており、フレームワークとCLIは無償で利用できる。Webブラウザ版/デスクトップアプリの「HyperFrames Studio」にも無料プランを用意。月額25ドルのProプランも用意しており、月間25,000クレジットに加え、上位のAIモデルが利用可能だ。",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165121.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-4474ad40f1",
       "title": "Dynamic Weird Machine Programming",
       "category": "ai",
@@ -226,25 +323,6 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9176685870",
-      "title": "Next.js Releases v15.5.30",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "v15.5.30",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v15.5.30",
         "kind": "primary"
       },
       "auto": true
@@ -305,25 +383,6 @@
         "name": "Codex",
         "url": "https://developers.openai.com/codex/changelog/",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-dce91ad732",
-      "title": "ChatGPTがMacをリアルタイム操作する「Skydive」、従来比10倍超の速さ",
-      "category": "gadget",
-      "date": "2026-12-15",
-      "collectedAt": "2026-12-16T01:23:47+09:00",
-      "summary": "しゃべるだけで、ChatGPTがMacをその場で操作してくれる。OpenAIは12月14日(現地時間)、ChatGPTのmacOS向けデスクトップアプリに、画面を見ながらリアルタイムにPCを操作する新しいインターフェイス「Skydive」を追加した。ChatGPT Pro(一部地域除く)とChatGPT Business Premiumユーザー(全世界)に向けて順次提供を始めている。Windows版は近日中にリリースする。",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2164839.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -404,25 +463,6 @@
       "auto": true
     },
     {
-      "slug": "auto-e7d1442e16",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "category": "ai",
-      "date": "2026-12-14",
-      "collectedAt": "2026-12-16T01:23:47+09:00",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-e500068b22",
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
       "category": "cloud",
@@ -438,26 +478,6 @@
         "name": "Publickey",
         "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-84d11a23d5",
-      "title": "OpenAI Node SDK Releases v7.74.0",
-      "category": "ai",
-      "date": "2026-12-12",
-      "collectedAt": "2026-12-12T21:08:53+09:00",
-      "summary": "7.74.0 (2026-12-12) Features api: flag mixed query parameters and request options ( #3270 ) ( befe4b3 ) api: support agent session expiration ( #3271 ) ( e341595 ) expose retry waits and call summaries in the TypeScript…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai",
-        "typescript"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.74.0",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -612,26 +632,6 @@
         "name": "Cursor Changelog",
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-8b641ee2db",
-      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "category": "cloud",
-      "date": "2026-12-07",
-      "collectedAt": "2026-12-07T12:59:47+09:00",
-      "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティングやサーバサイドレンダリング（SSR）、静的サイト生成（SSG）など多数の機能を備えています。…",
-      "why": "「react、next.js」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "react",
-        "next.js"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-        "kind": "roundup"
       },
       "auto": true
     },
