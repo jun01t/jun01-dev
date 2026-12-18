@@ -1,22 +1,117 @@
 {
-  "updatedAt": "2026-12-17T12:00:04+09:00",
+  "updatedAt": "2026-12-18T10:56:04+09:00",
   "items": [
     {
-      "slug": "auto-a9206cbe3a",
-      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
-      "category": "gadget",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
-      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.352",
+      "category": "ai",
+      "date": "2026-12-18",
+      "summary": "Added Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch.…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "キーボード",
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-39bbeeda00",
+      "title": "Next.js Releases v16.6.0-canary.25",
+      "category": "web",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "Core Changes Link Turbopack migration guide from webpack config error: #103516 Strip query strings from webpack asset paths in NFT traces: #103515 Add deprecation warning when using webpack bundler: #103499 Cache Next.js…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6fa8d1ef21",
+      "title": "ベンキュー、Macに調和するデザインのモニターアーム/マウス/デスクマット",
+      "category": "gadget",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "ベンキュージャパンは、Macに調和するデザインを採用した周辺機器の新ブランド「INFTYLAB」からAppleのStudio Display/Studio Display XDR、iMac専用のモニターアーム「Studio Arm AM01」、「Studio Arm AM02」、エルゴノミクスマウス「M Mouse PS01」、デスクマット「Flow Desk Mat PLG01」を12月23日に発売する。…",
+      "why": "「モニター、マウス、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター",
+        "マウス",
         "デスク"
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2165770.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7379159793",
+      "title": "Global post-election report",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/global-post-election-report",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-3684b3632d",
+      "title": "Next.js Releases v16.5.3",
+      "category": "web",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary.…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-512022a041",
+      "title": "Nextorage、最大140W給電/4画面出力のThunderbolt 5ドック",
+      "category": "gadget",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "Nextorageは、Thunderbolt 5対応の14in1ドッキングステーション「NX-DKT08PRO」を12月17日に発売した。価格はオープンプライスで、実売価格は4万7,980円。",
+      "why": "「ドッキング」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "ドッキング"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2165696.html",
         "kind": "roundup"
       },
       "auto": true
@@ -41,58 +136,98 @@
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.351",
+      "slug": "auto-32cda1537c",
+      "title": "Codex CLI Release: 0.179.0",
       "category": "ai",
       "date": "2026-12-17",
-      "summary": "Bug fixes and reliability improvements",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode.…",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "claude code"
+        "codex"
       ],
       "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
         "kind": "primary"
       },
       "auto": true
     },
     {
-      "slug": "auto-20e93d0e0e",
-      "title": "OpenAI Node SDK Releases v7.77.0",
+      "slug": "auto-3bf7f4bcff",
+      "title": "PerfectTed is making AI everyone’s advantage",
       "category": "ai",
       "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "7.77.0 (2026-12-16) Features api: expose agent session outcome status ( #3294 ) ( 56edfea ) api: support agent session outcome commands and events ( #3309 ) ( e6df88f ) Bug Fixes api: skip formatting disabled response lo…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
-        "openai"
+        "chatgpt",
+        "codex"
       ],
       "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/perfectted",
         "kind": "primary"
       },
       "auto": true
     },
     {
-      "slug": "auto-3684b3632d",
-      "title": "Next.js Releases v16.5.3",
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 17, 2026",
+      "category": "ai",
+      "date": "2026-12-17",
+      "summary": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-281c4c4289",
+      "title": "On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines",
       "category": "web",
       "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "v16.5.3",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-18T10:56:04+09:00",
+      "summary": "David Sojevic is an engineering director and Josef Strzibny is a Ruby developer advocate at SerpApi , which turns search results and other public web pages into structured data from a Rails app it has run since 2017.…",
+      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "next.js"
+        "rails"
       ],
       "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+        "name": "Ruby on Rails",
+        "url": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
         "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-a9206cbe3a",
+      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+      "category": "gadget",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
+      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "キーボード",
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
+        "kind": "roundup"
       },
       "auto": true
     },
@@ -114,6 +249,25 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/topic/special/2163978.html",
         "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-20e93d0e0e",
+      "title": "OpenAI Node SDK Releases v7.77.0",
+      "category": "ai",
+      "date": "2026-12-17",
+      "collectedAt": "2026-12-17T12:00:04+09:00",
+      "summary": "7.77.0 (2026-12-16) Features api: expose agent session outcome status ( #3294 ) ( 56edfea ) api: support agent session outcome commands and events ( #3309 ) ( e6df88f ) Bug Fixes api: skip formatting disabled response lo…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+        "kind": "primary"
       },
       "auto": true
     },
@@ -157,25 +311,6 @@
       "auto": true
     },
     {
-      "slug": "auto-eb8e6e6665",
-      "title": "Next.js Releases v16.6.0-canary.22",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "Misc Changes Docs: Address comments on turbopack migration docs: #103421 Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321 Docs: Add a migration guide for moving webpack config to turbopack:…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-174f6e492a",
       "title": "OpenAI Node SDK Releases v7.76.0",
       "category": "ai",
@@ -191,44 +326,6 @@
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-a15fbfc77a",
-      "title": "2026年PC Watch年末座談会を12月21日20時より生配信！",
-      "category": "gadget",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "今年(2026年)もPC Watch年末座談会を生配信いたします。日時は12月21日20時より。出演はライターの笠原一輝氏のほか、PC Watch編集長若杉、PC Watchデスク劉、AKIBA PC Hotline!デスク久保の4名です。",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165310.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5a48d31db6",
-      "title": "マウス、GeForce RTX 5070搭載で約1.58kgの軽量ゲーミングノート",
-      "category": "gadget",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "マウスコンピューターは12月16日、重量を約1.58kgに抑えた15.3型ゲーミングノート「G TUNE W5」シリーズを発売した。GeForce RTX 5060 Laptop GPU搭載の「G TUNE W5-I7G60BK-A」と、GeForce RTX 5070 Laptop GPU搭載の「G TUNE W5-I7G70BK-A」の2モデルを用意する。価格はそれぞれ42万4,800円から、45万1,800円から。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165219.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -267,24 +364,6 @@
       "source": {
         "name": "OpenAI",
         "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 16, 2026",
-      "category": "ai",
-      "date": "2026-12-16",
-      "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "kind": "primary"
       },
       "auto": true
@@ -347,46 +426,6 @@
       "auto": true
     },
     {
-      "slug": "auto-b998739adf",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "category": "ai",
-      "date": "2026-12-15",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "why": "「gpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.178.0",
-      "category": "ai",
-      "date": "2026-12-15",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default.…",
-      "why": "「codex、gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex",
-        "gpt"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-0aa1376f92",
       "title": "OpenAI Node SDK Releases v7.74.1",
       "category": "ai",
@@ -401,25 +440,6 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-250fe17bbc",
-      "title": "Meet Skydive",
-      "category": "ai",
-      "date": "2026-12-15",
-      "collectedAt": "2026-12-16T01:23:47+09:00",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/meet-skydive",
         "kind": "primary"
       },
       "auto": true
@@ -669,25 +689,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5c0f2c65b0",
-      "title": "This Week in Rails: December 4, 2026",
-      "category": "web",
-      "date": "2026-12-04",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "Hi, it’s Greg . Let’s explore this week’s changes in the Rails codebase. Update the default Bun version to 1.4.5 for new applications The fallback Bun version for new applications is updated from 1.0.1 to 1.4.5 , used fo…",
-      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "rails"
-      ],
-      "source": {
-        "name": "Ruby on Rails",
-        "url": "https://rubyonrails.org/2026/12/4/this-week-in-rails",
         "kind": "primary"
       },
       "auto": true
