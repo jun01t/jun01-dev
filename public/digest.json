@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T10:56:04+09:00",
+  "updatedAt": "2026-12-19T10:53:50+09:00",
   "items": [
     {
       "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.352",
+      "title": "Claude Code 2.1.353",
       "category": "ai",
-      "date": "2026-12-18",
-      "summary": "Added Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch.…",
+      "date": "2026-12-19",
+      "summary": "Added Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added i…",
       "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
@@ -20,12 +20,12 @@
       "auto": true
     },
     {
-      "slug": "auto-39bbeeda00",
-      "title": "Next.js Releases v16.6.0-canary.25",
+      "slug": "auto-d67d97bbd8",
+      "title": "Next.js Releases v16.6.0-canary.26",
       "category": "web",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "Core Changes Link Turbopack migration guide from webpack config error: #103516 Strip query strings from webpack asset paths in NFT traces: #103515 Add deprecation warning when using webpack bundler: #103499 Cache Next.js…",
+      "date": "2026-12-19",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "Core Changes Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591 Isolate Go test inputs and synchronize flaky Turbopack tests: #103560 Move lint jobs and typechecking to Vercel CI: #103565 dev:…",
       "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
@@ -33,7 +33,238 @@
       ],
       "source": {
         "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7bfc0edb4a",
+      "title": "明日から雪降る寒さ(&gt;_",
+      "category": "gadget",
+      "date": "2026-12-19",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……",
+      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "キーボード",
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1133d7c962",
+      "title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
+      "category": "gadget",
+      "date": "2026-12-19",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。",
+      "why": "「デスク、usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク",
+        "usb type-c"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-2568aca18a",
+      "title": "OpenAI Node SDK Releases v7.79.0",
+      "category": "ai",
+      "date": "2026-12-19",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "7.79.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #3334 ) ( 6543969 )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7937d54a3b",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-a9fa42ccdf",
+      "title": "Vue Releases v3.6.0-rc.20",
+      "category": "web",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.20",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-d7e1ba763c",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-3aeade938f",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-def0f0219c",
+      "title": "Vue Releases v3.5.48",
+      "category": "web",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.48",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-9ceca3f4bb",
+      "title": "OpenAI Node SDK Releases v7.78.0",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "7.78.0 (2026-12-18) Features api: support audio in Responses tool results ( #3325 ) ( cec662d ) api: support saved agent environments in sessions ( #3332 ) ( 8bdfeb4 ) Bug Fixes api: use Retry-After when retry-after-ms i…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-f6603d3454",
+      "title": "言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」",
+      "category": "gadget",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pro、Max、Ultraプランで利用できる。…",
+      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2165938.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-82e2ef08ec",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "category": "ai",
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-19T10:53:50+09:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt",
+        "codex"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "category": "ai",
+      "date": "2026-12-18",
+      "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "kind": "primary"
       },
       "auto": true
@@ -60,20 +291,20 @@
       "auto": true
     },
     {
-      "slug": "auto-7379159793",
-      "title": "Global post-election report",
-      "category": "ai",
+      "slug": "auto-39bbeeda00",
+      "title": "Next.js Releases v16.6.0-canary.25",
+      "category": "web",
       "date": "2026-12-18",
       "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "summary": "Core Changes Link Turbopack migration guide from webpack config error: #103516 Strip query strings from webpack asset paths in NFT traces: #103515 Add deprecation warning when using webpack bundler: #103499 Cache Next.js…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "chatgpt"
+        "next.js"
       ],
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/global-post-election-report",
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
         "kind": "primary"
       },
       "auto": true
@@ -94,25 +325,6 @@
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-512022a041",
-      "title": "Nextorage、最大140W給電/4画面出力のThunderbolt 5ドック",
-      "category": "gadget",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "Nextorageは、Thunderbolt 5対応の14in1ドッキングステーション「NX-DKT08PRO」を12月17日に発売した。価格はオープンプライスで、実売価格は4万7,980円。",
-      "why": "「ドッキング」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "ドッキング"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165696.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -155,44 +367,6 @@
       "auto": true
     },
     {
-      "slug": "auto-3bf7f4bcff",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "category": "ai",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/perfectted",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 17, 2026",
-      "category": "ai",
-      "date": "2026-12-17",
-      "summary": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-281c4c4289",
       "title": "On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines",
       "category": "web",
@@ -212,47 +386,6 @@
       "auto": true
     },
     {
-      "slug": "auto-a9206cbe3a",
-      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
-      "category": "gadget",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
-      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "キーボード",
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5f98436fc7",
-      "title": "初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored]",
-      "category": "gadget",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "ゲーミングPCの値上がりが続いている。デスクトップで一式揃えるとなると本体のほかにモニターやキーボードも必要になり、予算がふくらみがちだ。初めての1台をどう選ぶか迷っている人も多いのではないだろうか。",
-      "why": "「モニター、キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター",
-        "キーボード",
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/topic/special/2163978.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-20e93d0e0e",
       "title": "OpenAI Node SDK Releases v7.77.0",
       "category": "ai",
@@ -267,26 +400,6 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-950adc678b",
-      "title": "Next.js Releases v16.6.0-canary.23",
-      "category": "web",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "Core Changes Make @next/mcp public again and re-enable its deploy tests: #102467 Don't publish a Turbopack dev route removed while compiling: #103325 Ignore HMR changes and cleanup from replaced Turbopack change subscrip…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
         "kind": "primary"
       },
       "auto": true
@@ -330,45 +443,6 @@
       "auto": true
     },
     {
-      "slug": "auto-38349c05b7",
-      "title": "OpenAI Node SDK Releases v7.75.0",
-      "category": "ai",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "7.75.0 (2026-12-16) Features api: add gpt-6.3-astra-law to Responses models ( #3283 ) ( 6f6e6ba ) api: filter agent sessions by fleet ( #3293 ) ( 1b805cf ) api: support agent budget percentage events ( #3299 ) ( 7f675c8…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai",
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-bab42aca15",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "category": "ai",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-8362201b70",
       "title": "Nuxt Releases v5.0.0-alpha.0",
       "category": "web",
@@ -388,25 +462,6 @@
       "auto": true
     },
     {
-      "slug": "auto-4474ad40f1",
-      "title": "Dynamic Weird Machine Programming",
-      "category": "ai",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-2e39a81e11",
       "title": "Vite Releases v8.4.4",
       "category": "web",
@@ -421,25 +476,6 @@
       "source": {
         "name": "Vite Releases",
         "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0aa1376f92",
-      "title": "OpenAI Node SDK Releases v7.74.1",
-      "category": "ai",
-      "date": "2026-12-15",
-      "collectedAt": "2026-12-16T01:23:47+09:00",
-      "summary": "7.74.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #3281 ) ( a9566cd ) Chores api: use native constants for additional fixed schema values ( #3279 ) ( 0c58fbe )",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
         "kind": "primary"
       },
       "auto": true
@@ -651,44 +687,6 @@
       "source": {
         "name": "Cursor Changelog",
         "url": "https://cursor.com/changelog/multiplayer-slack",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-58129e9101",
-      "title": "Announcing TypeScript 7.1 RC",
-      "category": "web",
-      "date": "2026-12-05",
-      "collectedAt": "2026-12-05T13:03:40+09:00",
-      "summary": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScript 7.1 Beta, we’ve sh…",
-      "why": "TypeScript Blogの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "typescript"
-      ],
-      "source": {
-        "name": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-bdd2c0a874",
-      "title": "Vue Releases v3.6.0-rc.18",
-      "category": "web",
-      "date": "2026-12-04",
-      "collectedAt": "2026-12-04T20:25:57+09:00",
-      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
-      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vue"
-      ],
-      "source": {
-        "name": "Vue Releases",
-        "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
         "kind": "primary"
       },
       "auto": true
