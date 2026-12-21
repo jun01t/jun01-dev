@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-20T10:40:25+09:00",
+  "updatedAt": "2026-12-21T10:49:00+09:00",
   "items": [
+    {
+      "slug": "auto-b3a0ac5560",
+      "title": "Next.js Releases v16.6.0-canary.28",
+      "category": "web",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-21T10:49:00+09:00",
+      "summary": "Core Changes Recover from OOM-killed static workers in next build: #103450 Credits Huge thanks to @lukesandberg for helping!",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-cad9342d2a",
+      "title": "【ギア推し】手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった",
+      "category": "gadget",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-21T10:49:00+09:00",
+      "summary": "ゲーミングマウスを握る手のひらは思いのほか熱を持つ。長時間のゲームプレイで手のひらが蒸れてきて、不快な気分になった経験を持つゲーマーたちは多いはず。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-27841a5033",
+      "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
+      "category": "gadget",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-21T10:49:00+09:00",
+      "summary": "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。",
+      "why": "「ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "ディスプレイ"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-4be8320975",
+      "title": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "category": "cloud",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-21T10:49:00+09:00",
+      "summary": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する最大級の調査結果ですが、昨年の回答者が約1万2000人だったのに対して、今回は大幅に減少して約2600人となっています。…",
+      "why": "「javascript」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "javascript"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-f379b9510d",
       "title": "Next.js Releases v16.6.0-canary.27",
@@ -250,25 +326,6 @@
       "auto": true
     },
     {
-      "slug": "auto-f6603d3454",
-      "title": "言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」",
-      "category": "gadget",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pro、Max、Ultraプランで利用できる。…",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165938.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-82e2ef08ec",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "category": "ai",
@@ -308,27 +365,6 @@
       "auto": true
     },
     {
-      "slug": "auto-6fa8d1ef21",
-      "title": "ベンキュー、Macに調和するデザインのモニターアーム/マウス/デスクマット",
-      "category": "gadget",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "ベンキュージャパンは、Macに調和するデザインを採用した周辺機器の新ブランド「INFTYLAB」からAppleのStudio Display/Studio Display XDR、iMac専用のモニターアーム「Studio Arm AM01」、「Studio Arm AM02」、エルゴノミクスマウス「M Mouse PS01」、デスクマット「Flow Desk Mat PLG01」を12月23日に発売する。…",
-      "why": "「モニター、マウス、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター",
-        "マウス",
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2165770.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-39bbeeda00",
       "title": "Next.js Releases v16.6.0-canary.25",
       "category": "web",
@@ -343,25 +379,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-3684b3632d",
-      "title": "Next.js Releases v16.5.3",
-      "category": "web",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary.…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
         "kind": "primary"
       },
       "auto": true
@@ -630,26 +647,6 @@
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-6bd7555659",
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "category": "cloud",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。…",
-      "why": "「chatgpt、openai」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "openai"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-        "kind": "roundup"
       },
       "auto": true
     },
