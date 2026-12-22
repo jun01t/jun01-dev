@@ -1,6 +1,310 @@
 {
-  "updatedAt": "2026-12-21T10:49:00+09:00",
+  "updatedAt": "2026-12-22T12:41:07+09:00",
   "items": [
+    {
+      "slug": "auto-3263d6aefd",
+      "title": "PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」",
+      "category": "gadget",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "開発者のSaad Kamal氏は、無料のオープンソースAIデスクトップエージェント「Opensky」を公開している。対応OSはmacOS(Apple Silicon)、Windows/Linux(x64)。MITライセンスで、最新版はv0.9.9となっている。",
+      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "デスク"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166780.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-4bc0fcf330",
+      "title": "PREDUCTS、1つのアームでモバイルモニターを増設するパーツ",
+      "category": "gadget",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "PREDUCTSは、モニター背面を拡張する「BACKPACK」シリーズの新製品「Rod Adapter Set for BACKPACK」を12月18日に発売した。価格は9,900円。構成パーツの「Rod Monitor Adapter」と「Rod Monitor Adapter Hinge」もそれぞれ4,950円で販売する。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166769.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.354",
+      "category": "ai",
+      "date": "2026-12-22",
+      "summary": "Added Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most pl…",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-9c1be65953",
+      "title": "Next.js Releases v16.6.0-canary.29",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "v16.6.0-canary.29",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e56bdcba13",
+      "title": "create-vite@9.4.2",
+      "category": "web",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Features create-vite: update to TypeScript 7.1 ( #24542 ) ( 3c8690f ) Bug Fixes deps: update all non-major dependencies ( #24529 ) ( 034c7fc ) deps: update rolldown-related dependencies ( #24432 ) ( 9a95c18 ) Miscellaneo…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite",
+        "typescript"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-4a70e262d6",
+      "title": "plugin-legacy@8.2.6",
+      "category": "web",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Bug Fixes build: escape inline chunk import maps ( #24392 ) ( b021d81 ) deps: update all non-major dependencies ( #24431 ) ( 694a698 ) deps: update all non-major dependencies ( #24529 ) ( 034c7fc ) deps: update rolldown-…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1e902b4c8e",
+      "title": "Vite Releases v8.4.5",
+      "category": "web",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Features css: support es2026 build target for lightningcss ( #24533 ) ( 530dcb2 ) Bug Fixes build: close result on watch errors ( #24226 ) ( 3626087 ) build: skip directories when locating license files (fix #24526 ) ( #…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-910665d19f",
+      "title": "アイオー、120Hz対応で縦/横どちらでも設置できる16型モバイルモニター",
+      "category": "gadget",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "アイオーデータは、120Hz表示対応16型モバイルモニター「LCD-YCQ161SP」および「LCD-YC166SDX」を順次発売する。前者は2027年1月中旬、後者は2026年12月下旬に発売予定で、価格はいずれもオープンプライス。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166597.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-7fb29c7d11",
+      "title": "マウス、MousePro 15周年フェアに2in1や液晶セット3モデル",
+      "category": "gadget",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "マウスコンピューターは12月21日、法人向けPCブランド「MousePro」の15周年記念フェア第5弾に、2in1ノートPCや液晶ディスプレイセットを追加した。フェア期間は2027年2月3日10時59分まで。",
+      "why": "「マウス、ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス",
+        "ディスプレイ"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2166552.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-161319e6b5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "category": "ai",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-f63c4d8b71",
+      "title": "The next generation of game development",
+      "category": "ai",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-74d5b367bf",
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "category": "cloud",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ）を新機能として搭載したと発表しました。…",
+      "why": "「anthropic、typescript、javascript」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "anthropic",
+        "typescript",
+        "javascript"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1c9692f315",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "category": "ai",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-996a2b0ffa",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "ai",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "gpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "category": "ai",
+      "date": "2026-12-21",
+      "summary": "We’ve launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output.…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1e69a307ca",
+      "title": "2026 Wrap Up from the Rails Foundation",
+      "category": "web",
+      "date": "2026-12-21",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Each year in December, I sum up what the Rails Foundation accomplished throughout the year, and I gotta be honest, folks: this year was a doozy .…",
+      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "rails"
+      ],
+      "source": {
+        "name": "Ruby on Rails",
+        "url": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-b3a0ac5560",
       "title": "Next.js Releases v16.6.0-canary.28",
@@ -17,44 +321,6 @@
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-cad9342d2a",
-      "title": "【ギア推し】手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった",
-      "category": "gadget",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-21T10:49:00+09:00",
-      "summary": "ゲーミングマウスを握る手のひらは思いのほか熱を持つ。長時間のゲームプレイで手のひらが蒸れてきて、不快な気分になった経験を持つゲーマーたちは多いはず。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-27841a5033",
-      "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
-      "category": "gadget",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-21T10:49:00+09:00",
-      "summary": "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。",
-      "why": "「ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "ディスプレイ"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -116,24 +382,6 @@
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.353",
-      "category": "ai",
-      "date": "2026-12-19",
-      "summary": "Added Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added i…",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-d67d97bbd8",
       "title": "Next.js Releases v16.6.0-canary.26",
       "category": "web",
@@ -149,46 +397,6 @@
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-7bfc0edb4a",
-      "title": "明日から雪降る寒さ(&gt;_",
-      "category": "gadget",
-      "date": "2026-12-19",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……",
-      "why": "「キーボード、デスク」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "キーボード",
-        "デスク"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-1133d7c962",
-      "title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
-      "category": "gadget",
-      "date": "2026-12-19",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。",
-      "why": "「デスク、usb type-c」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "デスク",
-        "usb type-c"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -212,25 +420,6 @@
       "auto": true
     },
     {
-      "slug": "auto-7937d54a3b",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "category": "ai",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-a9fa42ccdf",
       "title": "Vue Releases v3.6.0-rc.20",
       "category": "web",
@@ -245,44 +434,6 @@
       "source": {
         "name": "Vue Releases",
         "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.20",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d7e1ba763c",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "category": "ai",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-3aeade938f",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "category": "ai",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "kind": "primary"
       },
       "auto": true
@@ -326,59 +477,21 @@
       "auto": true
     },
     {
-      "slug": "auto-82e2ef08ec",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "category": "ai",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "why": "「chatgpt、codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "chatgpt",
-        "codex"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 18, 2026",
-      "category": "ai",
-      "date": "2026-12-18",
-      "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude",
-        "mcp"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-39bbeeda00",
-      "title": "Next.js Releases v16.6.0-canary.25",
+      "slug": "auto-64da6f56ec",
+      "title": "Announcing TypeScript 7.1",
       "category": "web",
       "date": "2026-12-18",
-      "collectedAt": "2026-12-18T10:56:04+09:00",
-      "summary": "Core Changes Link Turbopack migration guide from webpack config error: #103516 Strip query strings from webpack asset paths in NFT traces: #103515 Add deprecation warning when using webpack bundler: #103499 Cache Next.js…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types.…",
+      "why": "TypeScript Blogの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "next.js"
+        "typescript",
+        "javascript"
       ],
       "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
+        "name": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
         "kind": "primary"
       },
       "auto": true
@@ -498,44 +611,6 @@
       "auto": true
     },
     {
-      "slug": "auto-b07bf392fc",
-      "title": "Vite Releases v8.4.3",
-      "category": "web",
-      "date": "2026-12-14",
-      "collectedAt": "2026-12-14T19:28:23+09:00",
-      "summary": "Features build: support chunkImportMap.include of Rolldown ( #24124 ) ( 24d9285 ) glob: point parse errors at the offending argument ( #24362 ) ( 6f76348 ) Bug Fixes add PluginContext.markNotCacheable with a dummy implem…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-7f0c3f22ae",
-      "title": "create-vite@9.4.1",
-      "category": "web",
-      "date": "2026-12-14",
-      "collectedAt": "2026-12-14T19:28:23+09:00",
-      "summary": "Bug Fixes create-vite: type the Svelte JS mount target ( #24351 ) ( 2b68154 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update all…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-e500068b22",
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
       "category": "cloud",
@@ -594,44 +669,6 @@
       "auto": true
     },
     {
-      "slug": "auto-343a36f33a",
-      "title": "Vite Releases v8.4.2",
-      "category": "web",
-      "date": "2026-12-10",
-      "collectedAt": "2026-12-08T17:00:22+09:00",
-      "summary": "Features allow @vitejs/devtools 0.9 as peer deps ( #24289 ) ( 54307dd ) cli: plugin name on cli startup errors ( #24309 ) ( f728a5f ) Bug Fixes deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-23cdb2c4f2",
-      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
-      "category": "cloud",
-      "date": "2026-12-09",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, Datadog’s PostgreSQL proxy.…",
-      "why": "「postgresql」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "postgresql"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-08563a4f95",
       "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
       "category": "web",
@@ -646,44 +683,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-79a8f0418b",
-      "title": "Terraform Releases v1.17.3",
-      "category": "cloud",
-      "date": "2026-12-07",
-      "collectedAt": "2026-12-03T02:59:41+09:00",
-      "summary": "1.17.3 (December 2, 2026) NOTES: This patch release contains dependency bumps ( #39564 ) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 ( #39540 ).",
-      "why": "Terraform Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "terraform"
-      ],
-      "source": {
-        "name": "Terraform Releases",
-        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-be75c40092",
-      "title": "Multiplayer Agents Everywhere you Work",
-      "category": "ai",
-      "date": "2026-12-07",
-      "collectedAt": "2026-12-07T12:59:47+09:00",
-      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs, and teammates can jump in, add context, or stee…",
-      "why": "Cursor Changelogの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "cursor"
-      ],
-      "source": {
-        "name": "Cursor Changelog",
-        "url": "https://cursor.com/changelog/multiplayer-slack",
         "kind": "primary"
       },
       "auto": true
