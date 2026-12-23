@@ -1,32 +1,51 @@
 {
-  "updatedAt": "2026-12-22T12:41:07+09:00",
+  "updatedAt": "2026-12-23T12:04:32+09:00",
   "items": [
     {
-      "slug": "auto-3263d6aefd",
-      "title": "PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」",
-      "category": "gadget",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "開発者のSaad Kamal氏は、無料のオープンソースAIデスクトップエージェント「Opensky」を公開している。対応OSはmacOS(Apple Silicon)、Windows/Linux(x64)。MITライセンスで、最新版はv0.9.9となっている。",
-      "why": "「デスク」に触れているので拾いました。全文の判断は出典を見てください。",
+      "slug": "auto-1ed89a1f44",
+      "title": "OpenAI Node SDK Releases v7.82.1",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "7.82.1 (2026-12-23) Bug Fixes api: remove source fields from project rate limits ( #3354 ) ( b62c41c )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
-        "デスク"
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-5a79d0dbf6",
+      "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
+      "category": "gadget",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。マウスコンピューターは12月23日、クリエイター向けブランド「DAIV」の新モデル「DAIV Z4-I7G60SR-C」を発売した。価格は42万4,800円から。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス"
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2166780.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
         "kind": "roundup"
       },
       "auto": true
     },
     {
-      "slug": "auto-4bc0fcf330",
-      "title": "PREDUCTS、1つのアームでモバイルモニターを増設するパーツ",
+      "slug": "auto-8a3a441dc7",
+      "title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
       "category": "gadget",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "PREDUCTSは、モニター背面を拡張する「BACKPACK」シリーズの新製品「Rod Adapter Set for BACKPACK」を12月18日に発売した。価格は9,900円。構成パーツの「Rod Monitor Adapter」と「Rod Monitor Adapter Hinge」もそれぞれ4,950円で販売する。",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "日本エイサーは12月22日、ProDesignerブランドの27型5K対応クリエイター向けモニター「PE270Xsmipruzx」を発売した。Acer公式オンラインストアでの価格は9万9,980円。",
       "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
       "points": [],
       "tags": [
@@ -34,17 +53,36 @@
       ],
       "source": {
         "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2166769.html",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167159.html",
         "kind": "roundup"
       },
       "auto": true
     },
     {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.354",
+      "slug": "auto-92e4e5cf76",
+      "title": "OpenAI Node SDK Releases v7.82.0",
       "category": "ai",
-      "date": "2026-12-22",
-      "summary": "Added Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most pl…",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "7.82.0 (2026-12-23) Features api: show which project rate limits inherit organization defaults ( #3353 ) ( 11ee62f ) Bug Fixes deps-dev: bump oxlint from 1.95.0 to 1.97.0 ( #3348 ) ( dccd948 )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.356",
+      "category": "ai",
+      "date": "2026-12-23",
+      "summary": "Bug fixes and reliability improvements",
       "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
       "points": [],
       "tags": [
@@ -53,6 +91,266 @@
       "source": {
         "name": "Claude Code",
         "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32cda1537c",
+      "title": "Codex CLI Release: 0.180.0",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary .…",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6ec907e114",
+      "title": "Next.js Releases v16.6.0-canary.32",
+      "category": "web",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "v16.6.0-canary.32",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-d10cace3e8",
+      "title": "4万円台の31.5型4Kモニター、INNOCN「D32U1」。65W給電に対応",
+      "category": "gadget",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。直販価格は4万7,800円。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167109.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-447abbe307",
+      "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
+      "category": "gadget",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。",
+      "why": "「在宅」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "在宅"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6c5fcecd47",
+      "title": "Next.js Releases v16.6.0-canary.31",
+      "category": "web",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Core Changes Clarify prerender debug hints for intercepted routes: #103751 perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709 Trace dev compilation in both bundlers and f…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-21764904ff",
+      "title": "OpenAI Node SDK Releases v7.81.0",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "7.81.0 (2026-12-22) Features api: add model family and API source cost filters ( #3307 ) ( 207eafa ) api: support image edits by saved request ID or image reference ( #3350 ) ( 23a8d9e ) Bug Fixes deps-dev: bump yargs fr…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-aeb6ccc70b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "why": "「chatgpt」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "chatgpt"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-cb94c4b044",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "category": "cloud",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイントインタイムリカバリが利用可能になったと発表しました。 ポイントインタイムリカバリは、データベースの状態を指定した過去の時刻の状態へと戻すことができる機能です。…",
+      "why": "「aurora、postgresql」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "aurora",
+        "postgresql"
+      ],
+      "source": {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-ffceff757c",
+      "title": "Next.js Releases v16.6.0-canary.30",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Core Changes Spawn static workers through a fork server with Turbopack: #101586 Misc Changes Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674 Turbopack: resolve next…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-1e902b4c8e",
+      "title": "Vite Releases v8.4.5",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-22T12:41:07+09:00",
+      "summary": "Features css: support es2026 build target for lightningcss ( #24533 ) ( 530dcb2 ) Bug Fixes build: close result on watch errors ( #24226 ) ( 3626087 ) build: skip directories when locating license files (fix #24526 ) ( #…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-5b7a758f04",
+      "title": "plugin-legacy@6.1.2",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Please refer to CHANGELOG.md for details.",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-58314aeff3",
+      "title": "plugin-legacy@8.2.7",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Bug Fixes legacy: avoid DOM clobbering ( #24561 ) ( 061db53 )",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-d08c83176d",
+      "title": "plugin-legacy@7.2.2",
+      "category": "web",
+      "date": "2026-12-22",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Please refer to CHANGELOG.md for details.",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0b2b6437e9",
+      "title": "Claude Platform release notes — December 22, 2026",
+      "category": "ai",
+      "date": "2026-12-22",
+      "summary": "Claude Enterprise cost and usage reports can now have null in model , product , and context_window .…",
+      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude"
+      ],
+      "source": {
+        "name": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "kind": "primary"
       },
       "auto": true
@@ -73,101 +371,6 @@
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e56bdcba13",
-      "title": "create-vite@9.4.2",
-      "category": "web",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "Features create-vite: update to TypeScript 7.1 ( #24542 ) ( 3c8690f ) Bug Fixes deps: update all non-major dependencies ( #24529 ) ( 034c7fc ) deps: update rolldown-related dependencies ( #24432 ) ( 9a95c18 ) Miscellaneo…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite",
-        "typescript"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-4a70e262d6",
-      "title": "plugin-legacy@8.2.6",
-      "category": "web",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "Bug Fixes build: escape inline chunk import maps ( #24392 ) ( b021d81 ) deps: update all non-major dependencies ( #24431 ) ( 694a698 ) deps: update all non-major dependencies ( #24529 ) ( 034c7fc ) deps: update rolldown-…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-1e902b4c8e",
-      "title": "Vite Releases v8.4.5",
-      "category": "web",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "Features css: support es2026 build target for lightningcss ( #24533 ) ( 530dcb2 ) Bug Fixes build: close result on watch errors ( #24226 ) ( 3626087 ) build: skip directories when locating license files (fix #24526 ) ( #…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-910665d19f",
-      "title": "アイオー、120Hz対応で縦/横どちらでも設置できる16型モバイルモニター",
-      "category": "gadget",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "アイオーデータは、120Hz表示対応16型モバイルモニター「LCD-YCQ161SP」および「LCD-YC166SDX」を順次発売する。前者は2027年1月中旬、後者は2026年12月下旬に発売予定で、価格はいずれもオープンプライス。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2166597.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-7fb29c7d11",
-      "title": "マウス、MousePro 15周年フェアに2in1や液晶セット3モデル",
-      "category": "gadget",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "マウスコンピューターは12月21日、法人向けPCブランド「MousePro」の15周年記念フェア第5弾に、2in1ノートPCや液晶ディスプレイセットを追加した。フェア期間は2027年2月3日10時59分まで。",
-      "why": "「マウス、ディスプレイ」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス",
-        "ディスプレイ"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2166552.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -250,43 +453,6 @@
       "auto": true
     },
     {
-      "slug": "auto-996a2b0ffa",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "category": "ai",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "why": "「gpt」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "gpt"
-      ],
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0b2b6437e9",
-      "title": "Claude Platform release notes — December 21, 2026",
-      "category": "ai",
-      "date": "2026-12-21",
-      "summary": "We’ve launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output.…",
-      "why": "Claude Platformの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude"
-      ],
-      "source": {
-        "name": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-1e69a307ca",
       "title": "2026 Wrap Up from the Rails Foundation",
       "category": "web",
@@ -301,25 +467,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-b3a0ac5560",
-      "title": "Next.js Releases v16.6.0-canary.28",
-      "category": "web",
-      "date": "2026-12-21",
-      "collectedAt": "2026-12-21T10:49:00+09:00",
-      "summary": "Core Changes Recover from OOM-killed static workers in next build: #103450 Credits Huge thanks to @lukesandberg for helping!",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
         "kind": "primary"
       },
       "auto": true
@@ -344,25 +491,6 @@
       "auto": true
     },
     {
-      "slug": "auto-f379b9510d",
-      "title": "Next.js Releases v16.6.0-canary.27",
-      "category": "web",
-      "date": "2026-12-20",
-      "collectedAt": "2026-12-20T10:40:25+09:00",
-      "summary": "Core Changes Remove legacy git-clone tests from agents-md-e2e.test.js: #103626 Fix concurrent read-modify-write race in DevTools config middleware: #103623 Use fake timers in adaptive export crash-recovery unit tests: #1…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-c6ee40ccc7",
       "title": "OpenAI Node SDK Releases v7.80.0",
       "category": "ai",
@@ -377,44 +505,6 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d67d97bbd8",
-      "title": "Next.js Releases v16.6.0-canary.26",
-      "category": "web",
-      "date": "2026-12-19",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "Core Changes Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591 Isolate Go test inputs and synchronize flaky Turbopack tests: #103560 Move lint jobs and typechecking to Vercel CI: #103565 dev:…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-2568aca18a",
-      "title": "OpenAI Node SDK Releases v7.79.0",
-      "category": "ai",
-      "date": "2026-12-19",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "7.79.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #3334 ) ( 6543969 )",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
         "kind": "primary"
       },
       "auto": true
@@ -458,25 +548,6 @@
       "auto": true
     },
     {
-      "slug": "auto-9ceca3f4bb",
-      "title": "OpenAI Node SDK Releases v7.78.0",
-      "category": "ai",
-      "date": "2026-12-18",
-      "collectedAt": "2026-12-19T10:53:50+09:00",
-      "summary": "7.78.0 (2026-12-18) Features api: support audio in Responses tool results ( #3325 ) ( cec662d ) api: support saved agent environments in sessions ( #3332 ) ( 8bdfeb4 ) Bug Fixes api: use Retry-After when retry-after-ms i…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-64da6f56ec",
       "title": "Announcing TypeScript 7.1",
       "category": "web",
@@ -497,25 +568,6 @@
       "auto": true
     },
     {
-      "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.179.0",
-      "category": "ai",
-      "date": "2026-12-17",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode.…",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-281c4c4289",
       "title": "On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines",
       "category": "web",
@@ -530,25 +582,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-20e93d0e0e",
-      "title": "OpenAI Node SDK Releases v7.77.0",
-      "category": "ai",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "7.77.0 (2026-12-16) Features api: expose agent session outcome status ( #3294 ) ( 56edfea ) api: support agent session outcome commands and events ( #3309 ) ( e6df88f ) Bug Fixes api: skip formatting disabled response lo…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
         "kind": "primary"
       },
       "auto": true
@@ -588,44 +621,6 @@
         "name": "Nuxt Releases",
         "url": "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.0",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-2e39a81e11",
-      "title": "Vite Releases v8.4.4",
-      "category": "web",
-      "date": "2026-12-15",
-      "collectedAt": "2026-12-16T01:23:47+09:00",
-      "summary": "Features point worker options and /public import errors at the source position ( #24451 ) ( 6a8f984 ) Bug Fixes asset: watch imported assets in bundled mode ( #23944 ) ( 82f8375 ) bundled-dev: fallback page races ( #2436…",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "vite"
-      ],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e500068b22",
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "category": "cloud",
-      "date": "2026-12-14",
-      "collectedAt": "2026-12-14T19:28:23+09:00",
-      "summary": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサービスとして提供している「HCP Terraform」（旧Terraform Cloud/Terraform SaaS）に対する不正アクセスがあったことを明らかにしました。…",
-      "why": "「terraform」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "terraform"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
-        "kind": "roundup"
       },
       "auto": true
     },
