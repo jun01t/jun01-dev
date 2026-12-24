@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-23T12:04:32+09:00",
+  "updatedAt": "2026-12-24T12:00:14+09:00",
   "items": [
+    {
+      "slug": "auto-113552de0a",
+      "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
+      "category": "gadget",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-24T12:00:14+09:00",
+      "summary": "マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した。価格は2万7,940円。",
+      "why": "「モニター、マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター",
+        "マウス"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167537.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-cf9a884cb8",
+      "title": "Nuxt Releases v5.0.0-alpha.1",
+      "category": "web",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-24T12:00:14+09:00",
+      "summary": "v5.0.0-alpha.1 is the second alpha release of Nuxt 5, for early testing 👀 Thank you to everyone who has been trying out the first alpha! This one lands some of the breaking changes we said we were weighing up, removes m…",
+      "why": "Nuxt Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "nuxt"
+      ],
+      "source": {
+        "name": "Nuxt Releases",
+        "url": "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-0eab9d11ad",
+      "title": "Next.js Releases v16.6.0-canary.34",
+      "category": "web",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-24T12:00:14+09:00",
+      "summary": "Misc Changes Add .verify/environment.json for code review verification: #103754 skills(next-performance): mention --json for Request Insights details: #103765 Credits Huge thanks to @timneutkens and @wbinnssmith for help…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-784975e8ad",
+      "title": "Next.js Releases v16.6.0-canary.33",
+      "category": "web",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-24T12:00:14+09:00",
+      "summary": "Core Changes Isolate config loading for Request Insights server discovery: #103764 Turbopack: add Module Federation remote consumption: #97625 test: fix remaining flaky PR test suites: #103772 perf(server): memoize Route…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-ffceff757c",
+      "title": "Next.js Releases v16.6.0-canary.30",
+      "category": "web",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Core Changes perf(server): add buffered sendResponse fast path, use streamToNodeResponse, and lazy-init NextRequest.nextUrl &amp; NextResponse.cookies: #103640 Enable cross-language LTO for primary native targets: #98001…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-6ec907e114",
+      "title": "Next.js Releases v16.6.0-canary.32",
+      "category": "web",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "Core Changes feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590 Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753 perf(server): pre-index static assets, stati…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "mcp",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.357",
+      "category": "ai",
+      "date": "2026-12-23",
+      "summary": "Bug fixes and reliability improvements",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-1ed89a1f44",
       "title": "OpenAI Node SDK Releases v7.82.1",
@@ -16,6 +150,44 @@
       "source": {
         "name": "OpenAI Node SDK Releases",
         "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-92e4e5cf76",
+      "title": "OpenAI Node SDK Releases v7.82.0",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T12:04:32+09:00",
+      "summary": "7.82.0 (2026-12-23) Features api: show which project rate limits inherit organization defaults ( #3353 ) ( 11ee62f ) Bug Fixes deps-dev: bump oxlint from 1.95.0 to 1.97.0 ( #3348 ) ( dccd948 )",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32cda1537c",
+      "title": "Codex CLI Release: 0.180.0",
+      "category": "ai",
+      "date": "2026-12-23",
+      "collectedAt": "2026-10-24T10:21:19+09:00",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary .…",
+      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "codex"
+      ],
+      "source": {
+        "name": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/",
         "kind": "primary"
       },
       "auto": true
@@ -59,81 +231,6 @@
       "auto": true
     },
     {
-      "slug": "auto-92e4e5cf76",
-      "title": "OpenAI Node SDK Releases v7.82.0",
-      "category": "ai",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "7.82.0 (2026-12-23) Features api: show which project rate limits inherit organization defaults ( #3353 ) ( 11ee62f ) Bug Fixes deps-dev: bump oxlint from 1.95.0 to 1.97.0 ( #3348 ) ( dccd948 )",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.356",
-      "category": "ai",
-      "date": "2026-12-23",
-      "summary": "Bug fixes and reliability improvements",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-32cda1537c",
-      "title": "Codex CLI Release: 0.180.0",
-      "category": "ai",
-      "date": "2026-12-23",
-      "collectedAt": "2026-10-24T10:21:19+09:00",
-      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary .…",
-      "why": "「codex」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "codex"
-      ],
-      "source": {
-        "name": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-6ec907e114",
-      "title": "Next.js Releases v16.6.0-canary.32",
-      "category": "web",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "v16.6.0-canary.32",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-d10cace3e8",
       "title": "4万円台の31.5型4Kモニター、INNOCN「D32U1」。65W給電に対応",
       "category": "gadget",
@@ -149,44 +246,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2167109.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-447abbe307",
-      "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
-      "category": "gadget",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。",
-      "why": "「在宅」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "在宅"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-6c5fcecd47",
-      "title": "Next.js Releases v16.6.0-canary.31",
-      "category": "web",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "Core Changes Clarify prerender debug hints for intercepted routes: #103751 perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709 Trace dev compilation in both bundlers and f…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -245,25 +304,6 @@
         "name": "Publickey",
         "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-ffceff757c",
-      "title": "Next.js Releases v16.6.0-canary.30",
-      "category": "web",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "Core Changes Spawn static workers through a fork server with Turbopack: #101586 Misc Changes Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674 Turbopack: resolve next…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -351,25 +391,6 @@
       "source": {
         "name": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-9c1be65953",
-      "title": "Next.js Releases v16.6.0-canary.29",
-      "category": "web",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-22T12:41:07+09:00",
-      "summary": "v16.6.0-canary.29",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29",
         "kind": "primary"
       },
       "auto": true
@@ -659,25 +680,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-08563a4f95",
-      "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
-      "category": "web",
-      "date": "2026-12-08",
-      "collectedAt": "2026-12-09T16:27:56+09:00",
-      "summary": "Anna Kanunnikova is a senior Ruby on Rails developer at Reinvented Hospitality, where a small team builds an all-in-one platform for hotels, restaurants, and conference venues in Sweden.…",
-      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "ruby on rails"
-      ],
-      "source": {
-        "name": "Ruby on Rails",
-        "url": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
         "kind": "primary"
       },
       "auto": true
