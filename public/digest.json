@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-24T12:00:14+09:00",
+  "updatedAt": "2026-12-25T11:53:33+09:00",
   "items": [
+    {
+      "slug": "auto-45f30c3c87",
+      "title": "Next.js Releases v16.6.0-canary.35",
+      "category": "web",
+      "date": "2026-12-25",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "Core Changes refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 Run Switchyard under Go's race detector in CI: #101792 Lint Switchyard's Go code in CI: #10226…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-615ee9b011",
+      "title": "ASUS、最大680Hz駆動の31.5型4K有機ELモニター「PG32UCDN」",
+      "category": "gadget",
+      "date": "2026-12-25",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "ASUSは12月22日(台湾時間)、ゲーミングブランド「ROG」の有機ELモニター5製品をCES 2027に向けて発表した。31.5型4Kモデル「ROG Swift OLED PG32UCDN」と「ROG Strix OLED XG32UCDMG」のほか、26.5型QHDモデル3製品を用意する。日本国内では、PG32UCDNのみ2027年第1四半期の早い時期としているが、それ以外のモデルは未定。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167879.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-ef0b509312",
+      "title": "Vite Releases v8.5.0-beta.0",
+      "category": "web",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "Features add experimental.importAttributes ( #24466 ) ( bc4e364 ) add renderBundle hook support ( #24461 ) ( 0554df9 ) add import attributes support in build and optimize deps ( #24467 ) ( 3197086 ) build: implement rend…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-32924f6e79",
+      "title": "Nextorage、モバイルモニターや半固体バッテリなどアクセサリ5製品",
+      "category": "gadget",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "Nextorageは、デジタル関連製品のブランド「N/U」から、モバイルモニター、USBメモリ、モバイルバッテリ、USB充電器の4カテゴリ5製品を12月24日より順次発売する。価格はいずれもオープンプライス。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167780.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-29b141aac1",
+      "title": "Thunderbolt 5対応で4Kよりも横に広い！39.7型湾曲ウルトラワイドモニター",
+      "category": "gadget",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "LGエレクトロニクス・ジャパンは、Thunderbolt 5対応で5K2K(5,120×2,160ドット)解像度のNano IPS Black湾曲パネルを採用した39.7型ウルトラワイドモニター「40U990C-W」の予約を12月24日に開始した。発売は2027年2月下旬を予定している。実売予想価格は26万4,000円前後の見込み。なお現在、直販限定で予約特別価格の20万9,800円にて販売している。",
+      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "モニター"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2167752.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-e54d787de1",
+      "title": "Claude Code 2.1.358",
+      "category": "ai",
+      "date": "2026-12-24",
+      "summary": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "claude code"
+      ],
+      "source": {
+        "name": "Claude Code",
+        "url": "https://code.claude.com/docs/en/changelog",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-9eab56637a",
+      "title": "Vite Releases v8.4.6",
+      "category": "web",
+      "date": "2026-12-24",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "Bug Fixes asset: cache built URLs by inlining policy ( #24384 ) ( e2abf05 ) asset: check the loaded module when deciding whether to inline an entry asset ( #24278 ) ( 46e06b1 ) bundled-dev: don't lose an update when a pa…",
+      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vite"
+      ],
+      "source": {
+        "name": "Vite Releases",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-113552de0a",
       "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
@@ -98,44 +230,6 @@
       "auto": true
     },
     {
-      "slug": "auto-6ec907e114",
-      "title": "Next.js Releases v16.6.0-canary.32",
-      "category": "web",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "Core Changes feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590 Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753 perf(server): pre-index static assets, stati…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "mcp",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e54d787de1",
-      "title": "Claude Code 2.1.357",
-      "category": "ai",
-      "date": "2026-12-23",
-      "summary": "Bug fixes and reliability improvements",
-      "why": "Claude Codeの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "claude code"
-      ],
-      "source": {
-        "name": "Claude Code",
-        "url": "https://code.claude.com/docs/en/changelog",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-1ed89a1f44",
       "title": "OpenAI Node SDK Releases v7.82.1",
       "category": "ai",
@@ -189,63 +283,6 @@
         "name": "Codex",
         "url": "https://developers.openai.com/codex/changelog/",
         "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5a79d0dbf6",
-      "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
-      "category": "gadget",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。マウスコンピューターは12月23日、クリエイター向けブランド「DAIV」の新モデル「DAIV Z4-I7G60SR-C」を発売した。価格は42万4,800円から。",
-      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "マウス"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-8a3a441dc7",
-      "title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
-      "category": "gadget",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "日本エイサーは12月22日、ProDesignerブランドの27型5K対応クリエイター向けモニター「PE270Xsmipruzx」を発売した。Acer公式オンラインストアでの価格は9万9,980円。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2167159.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d10cace3e8",
-      "title": "4万円台の31.5型4Kモニター、INNOCN「D32U1」。65W給電に対応",
-      "category": "gadget",
-      "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。直販価格は4万7,800円。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2167109.html",
-        "kind": "roundup"
       },
       "auto": true
     },
@@ -339,40 +376,6 @@
       "source": {
         "name": "Vite Releases",
         "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-58314aeff3",
-      "title": "plugin-legacy@8.2.7",
-      "category": "web",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "Bug Fixes legacy: avoid DOM clobbering ( #24561 ) ( 061db53 )",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-d08c83176d",
-      "title": "plugin-legacy@7.2.2",
-      "category": "web",
-      "date": "2026-12-22",
-      "collectedAt": "2026-12-23T12:04:32+09:00",
-      "summary": "Please refer to CHANGELOG.md for details.",
-      "why": "Vite Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [],
-      "source": {
-        "name": "Vite Releases",
-        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
         "kind": "primary"
       },
       "auto": true
