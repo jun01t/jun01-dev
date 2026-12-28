@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-27T11:15:21+09:00",
+  "updatedAt": "2026-12-28T11:39:46+09:00",
   "items": [
+    {
+      "slug": "auto-5cedf0b4b9",
+      "title": "Next.js Releases v16.6.0-canary.38",
+      "category": "web",
+      "date": "2026-12-28",
+      "collectedAt": "2026-12-28T11:39:46+09:00",
+      "summary": "Core Changes Warn in Turbopack when root app/not-found is defined without a root layout: #103886 fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891 Set cwd and NODE_ENV and fall back safely…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-150e1a9056",
+      "title": "【ギア推し】手が小さくても、浅く持っても収まる。世界王者と開発したゲーミングマウスの実力は？",
+      "category": "gadget",
+      "date": "2026-12-28",
+      "collectedAt": "2026-12-28T11:39:46+09:00",
+      "summary": "「ROG Harpe II Ace Mini」は、ASUSのゲーミングブランドROGが手がける重量47gのコンパクトな無線マウスだ。今回メインで取り上げる「ROG Harpe II Ace Mini Demon1 Edition」は、プロゲーマーのDemon1氏の名前を冠したモデルである。",
+      "why": "「マウス」に触れているので拾いました。全文の判断は出典を見てください。",
+      "points": [],
+      "tags": [
+        "マウス"
+      ],
+      "source": {
+        "name": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2168269.html",
+        "kind": "roundup"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-67947f0c7e",
       "title": "Next.js Releases v16.6.0-canary.37",
@@ -98,25 +136,6 @@
       "auto": true
     },
     {
-      "slug": "auto-45f30c3c87",
-      "title": "Next.js Releases v16.6.0-canary.35",
-      "category": "web",
-      "date": "2026-12-25",
-      "collectedAt": "2026-12-25T11:53:33+09:00",
-      "summary": "Core Changes refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 Run Switchyard under Go's race detector in CI: #101792 Lint Switchyard's Go code in CI: #10226…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-615ee9b011",
       "title": "ASUS、最大680Hz駆動の31.5型4K有機ELモニター「PG32UCDN」",
       "category": "gadget",
@@ -132,6 +151,25 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2167879.html",
         "kind": "roundup"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-45f30c3c87",
+      "title": "Next.js Releases v16.6.0-canary.35",
+      "category": "web",
+      "date": "2026-12-25",
+      "collectedAt": "2026-12-25T11:53:33+09:00",
+      "summary": "Core Changes refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 Run Switchyard under Go's race detector in CI: #101792 Lint Switchyard's Go code in CI: #10226…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+        "kind": "primary"
       },
       "auto": true
     },
@@ -211,25 +249,6 @@
       "auto": true
     },
     {
-      "slug": "auto-29b141aac1",
-      "title": "Thunderbolt 5対応で4Kよりも横に広い！39.7型湾曲ウルトラワイドモニター",
-      "category": "gadget",
-      "date": "2026-12-24",
-      "collectedAt": "2026-12-25T11:53:33+09:00",
-      "summary": "LGエレクトロニクス・ジャパンは、Thunderbolt 5対応で5K2K(5,120×2,160ドット)解像度のNano IPS Black湾曲パネルを採用した39.7型ウルトラワイドモニター「40U990C-W」の予約を12月24日に開始した。発売は2027年2月下旬を予定している。実売予想価格は26万4,000円前後の見込み。なお現在、直販限定で予約特別価格の20万9,800円にて販売している。",
-      "why": "「モニター」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "モニター"
-      ],
-      "source": {
-        "name": "PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2167752.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
       "slug": "auto-cf9a884cb8",
       "title": "Nuxt Releases v5.0.0-alpha.1",
       "category": "web",
@@ -244,25 +263,6 @@
       "source": {
         "name": "Nuxt Releases",
         "url": "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.1",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-0eab9d11ad",
-      "title": "Next.js Releases v16.6.0-canary.34",
-      "category": "web",
-      "date": "2026-12-24",
-      "collectedAt": "2026-12-24T12:00:14+09:00",
-      "summary": "Misc Changes Add .verify/environment.json for code review verification: #103754 skills(next-performance): mention --json for Request Insights details: #103765 Credits Huge thanks to @timneutkens and @wbinnssmith for help…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
         "kind": "primary"
       },
       "auto": true
