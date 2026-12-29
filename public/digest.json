@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T11:39:46+09:00",
+  "updatedAt": "2026-12-29T13:33:26+09:00",
   "items": [
+    {
+      "slug": "auto-5b239db039",
+      "title": "Next.js Releases v16.6.0-canary.39",
+      "category": "web",
+      "date": "2026-12-29",
+      "collectedAt": "2026-12-29T13:33:26+09:00",
+      "summary": "Core Changes Allow ESM default re-exports in middleware/proxy export validation: #103882 fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893 Skip colocated test and mock f…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "react",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-5cedf0b4b9",
       "title": "Next.js Releases v16.6.0-canary.38",
@@ -151,25 +171,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/news/2167879.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-45f30c3c87",
-      "title": "Next.js Releases v16.6.0-canary.35",
-      "category": "web",
-      "date": "2026-12-25",
-      "collectedAt": "2026-12-25T11:53:33+09:00",
-      "summary": "Core Changes refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 Run Switchyard under Go's race detector in CI: #101792 Lint Switchyard's Go code in CI: #10226…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
-        "kind": "primary"
       },
       "auto": true
     },
