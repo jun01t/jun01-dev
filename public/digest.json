@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-30T12:14:53+09:00",
+  "updatedAt": "2026-12-31T12:24:54+09:00",
   "items": [
+    {
+      "slug": "auto-7c61a92d14",
+      "title": "Next.js Releases v16.6.0-canary.41",
+      "category": "web",
+      "date": "2026-12-31",
+      "collectedAt": "2026-12-31T12:24:54+09:00",
+      "summary": "Core Changes perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: #103969 perf(server): skip compression on static 304 responses and streamline router-server static dispatch: #1040…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-ec29fcf32d",
+      "title": "OpenAI Node SDK Releases v7.83.0",
+      "category": "ai",
+      "date": "2026-12-31",
+      "collectedAt": "2026-12-31T12:24:54+09:00",
+      "summary": "7.83.0 (2026-12-30) Compatibility changes If you pass path or defaultBaseURL to client.models.list() , move them to the second argument. This prevents pagination filters from changing the request destination.…",
+      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "openai"
+      ],
+      "source": {
+        "name": "OpenAI Node SDK Releases",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-a0a21783c1",
       "title": "Next.js Releases v16.6.0-canary.40",
@@ -77,26 +115,6 @@
         "name": "PC Watch",
         "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2168269.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-67947f0c7e",
-      "title": "Next.js Releases v16.6.0-canary.37",
-      "category": "web",
-      "date": "2026-12-27",
-      "collectedAt": "2026-12-27T11:15:21+09:00",
-      "summary": "Misc Changes docs: explain how the route announcer affects Playwright tests: #103915 docs: add missing imports to auth and webhook examples: #103909 Credits Huge thanks to @aurorascharff for helping!",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "aurora",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
-        "kind": "primary"
       },
       "auto": true
     },
@@ -552,25 +570,6 @@
         "name": "Publickey",
         "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
         "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-c6ee40ccc7",
-      "title": "OpenAI Node SDK Releases v7.80.0",
-      "category": "ai",
-      "date": "2026-12-20",
-      "collectedAt": "2026-12-20T10:40:25+09:00",
-      "summary": "7.80.0 (2026-12-19) Features api: support tool changes in Responses configuration updates ( #3336 ) ( 5e49c0f ) Bug Fixes api: enforce request timeouts while reading HTTP error bodies ( #3331 ) ( db2a691 ) examples: repo…",
-      "why": "OpenAI Node SDK Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "openai"
-      ],
-      "source": {
-        "name": "OpenAI Node SDK Releases",
-        "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
-        "kind": "primary"
       },
       "auto": true
     },
