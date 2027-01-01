@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-31T12:24:54+09:00",
+  "updatedAt": "2027-01-01T12:31:00+09:00",
   "items": [
+    {
+      "slug": "auto-a5a85a5480",
+      "title": "Vue Releases v3.5.49",
+      "category": "web",
+      "date": "2027-01-01",
+      "collectedAt": "2027-01-01T12:31:00+09:00",
+      "summary": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+      "why": "Vue Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "vue"
+      ],
+      "source": {
+        "name": "Vue Releases",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-cbe209cb02",
+      "title": "Next.js Releases v16.6.0-canary.42",
+      "category": "web",
+      "date": "2027-01-01",
+      "collectedAt": "2027-01-01T12:31:00+09:00",
+      "summary": "Core Changes Fix webpack federation fixture with React 18: #103797 Fix classic Turbopack Module Federation compatibility: #103814 Misc Changes turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039 tu…",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "react",
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+        "kind": "primary"
+      },
+      "auto": true
+    },
+    {
+      "slug": "auto-08cc819c59",
+      "title": "This Year in Rails",
+      "category": "web",
+      "date": "2026-12-31",
+      "collectedAt": "2027-01-01T12:31:00+09:00",
+      "summary": "Happy Holidays, this is Claudio, Emmanuel, Greg, Vipul, Wojciech, and Zzak, bringing you the summary of what happened with Rails in the past year.…",
+      "why": "Ruby on Railsの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "rails"
+      ],
+      "source": {
+        "name": "Ruby on Rails",
+        "url": "https://rubyonrails.org/2026/12/31/this-week-in-rails",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-7c61a92d14",
       "title": "Next.js Releases v16.6.0-canary.41",
@@ -76,25 +134,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5cedf0b4b9",
-      "title": "Next.js Releases v16.6.0-canary.38",
-      "category": "web",
-      "date": "2026-12-28",
-      "collectedAt": "2026-12-28T11:39:46+09:00",
-      "summary": "Core Changes Warn in Turbopack when root app/not-found is defined without a root layout: #103886 fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891 Set cwd and NODE_ENV and fall back safely…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
         "kind": "primary"
       },
       "auto": true
@@ -646,44 +685,6 @@
       "source": {
         "name": "Ruby on Rails",
         "url": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-e839cec374",
-      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-      "category": "cloud",
-      "date": "2026-12-17",
-      "collectedAt": "2026-12-17T12:00:04+09:00",
-      "summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 HashiCorpは12月7日、社内で利用していた継続的インテグレーション（CI）システムに悪意のある活動を発見。…",
-      "why": "「terraform」に触れているので拾いました。全文の判断は出典を見てください。",
-      "points": [],
-      "tags": [
-        "terraform"
-      ],
-      "source": {
-        "name": "Publickey",
-        "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-        "kind": "roundup"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-8362201b70",
-      "title": "Nuxt Releases v5.0.0-alpha.0",
-      "category": "web",
-      "date": "2026-12-16",
-      "collectedAt": "2026-12-16T19:04:33+09:00",
-      "summary": "v5.0.0-alpha.0 is the first alpha release of Nuxt 5, for early testing Timetable : 15 December 🗺️ Roadmap Today we release the first alpha of Nuxt 5! We'd love early adopters to try it on real projects.…",
-      "why": "Nuxt Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "nuxt"
-      ],
-      "source": {
-        "name": "Nuxt Releases",
-        "url": "https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.0",
         "kind": "primary"
       },
       "auto": true
