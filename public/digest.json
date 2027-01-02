@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2027-01-01T12:31:00+09:00",
+  "updatedAt": "2027-01-02T12:04:58+09:00",
   "items": [
+    {
+      "slug": "auto-c02ef54a61",
+      "title": "Next.js Releases v16.6.0-canary.43",
+      "category": "web",
+      "date": "2027-01-02",
+      "collectedAt": "2027-01-02T12:04:58+09:00",
+      "summary": "Misc Changes build(next-swc): deduplicate browserslist/wasmparser and size-optimize cold crates: #103932 Credits Huge thanks to @timneutkens for helping!",
+      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
+      "points": [],
+      "tags": [
+        "next.js"
+      ],
+      "source": {
+        "name": "Next.js Releases",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
+        "kind": "primary"
+      },
+      "auto": true
+    },
     {
       "slug": "auto-a5a85a5480",
       "title": "Vue Releases v3.5.49",
@@ -114,26 +133,6 @@
       "source": {
         "name": "Next.js Releases",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
-        "kind": "primary"
-      },
-      "auto": true
-    },
-    {
-      "slug": "auto-5b239db039",
-      "title": "Next.js Releases v16.6.0-canary.39",
-      "category": "web",
-      "date": "2026-12-29",
-      "collectedAt": "2026-12-29T13:33:26+09:00",
-      "summary": "Core Changes Allow ESM default re-exports in middleware/proxy export validation: #103882 fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893 Skip colocated test and mock f…",
-      "why": "Next.js Releasesの更新です。机の対象に入っているので、抜粋だけ置いています。続きは出典で確認できます。",
-      "points": [],
-      "tags": [
-        "react",
-        "next.js"
-      ],
-      "source": {
-        "name": "Next.js Releases",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
         "kind": "primary"
       },
       "auto": true
